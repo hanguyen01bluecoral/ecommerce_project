@@ -1,0 +1,154 @@
+.blogs.blog-page .section-title {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.none {
+    display: none;
+}
+
+.product-side {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+
+/* filter */
+
+.product-side .side-bar {
+    width: 300px;
+    height: 100%;
+}
+
+.sidebar {
+    /* float: left; */
+    width: 100%;
+}
+
+.sidebar-heading {
+    padding: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    background-color: #eee;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.filter-item {
+    border-right: 1px solid #eee;
+    border-left: 1px solid #eee;
+}
+
+.filter-item-inner {
+    border-bottom: 1px solid #eee;
+}
+
+.filter-item-inner-heading {
+    position: relative;
+    padding: 10px;
+    padding-right: 30px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.filter-item-inner-heading.minus:after,
+.filter-item-inner-heading.plus:after {
+    position: absolute;
+    top: 33%;
+    right: 7.5%;
+    font-size: .6em;
+}
+
+.filter-item-inner-heading.minus:after {
+    content: "";
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-left: 6px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M2 6L6 2l4 4' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.filter-item-inner-heading.plus:after {
+    content: "";
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M2 2l4 4 4-4' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-left: 6px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.filter-attribute-list {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.55s ease;
+}
+
+.filter-attribute-list-inner {
+    padding: 0 10px 15px;
+}
+
+.filter-attribute-item {
+    padding-left: 10px;
+    margin-top: 5px;
+}
+
+.filter-attribute-item:first-child {
+    margin-top: 0;
+}
+
+.filter-attribute-item {
+    display: flex;
+    align-items: center;
+}
+
+.filter-attribute-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+
+.filter-attribute-label {
+    font-size: 15px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.box-prod {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.product1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    width: 100%;
+}
+
+.loadmore {
+    display: inline-block;
+    width: 200px;
+    height: 40px;
+    background-color: rgb(79, 79, 244);
+    padding: 10px;
+    text-align: center;
+    border-radius: 40px;
+    color: white;
+    transition: all .3s;
+}
+
+.loadmore:hover {
+    background-color: rgb(108, 108, 245);
+}
