@@ -1,61 +1,61 @@
-let cart = localStorage.getItem("cart") ?
-    JSON.parse(localStorage.getItem("cart")) : []
+// let cart = localStorage.getItem("cart") ?
+//     JSON.parse(localStorage.getItem("cart")) : []
 
 
-function displayCartProduct() {
-    let results = ""
-    const cartProduct = document.getElementById("cart-product")
-    cart.forEach((item) => {
-        results += `
-        <tr class="cart-item">
-            <td></td>
-            <td class="cart-image">
-                <img src="${item.img.singleImage}" alt="" data-id=${item.id} class="cart-product-image">
-                <i class="bi bi-x delete-cart" data-id=${item.id}></i>
-            </td>
-            <td>${item.name}</td>
-            <td>$${item.price.newPrice.toFixed(2)}</td>
-            <td>${item.quantity}</td>
-            <td>$${(item.price.newPrice * item.quantity).toFixed(2)}</td>
-        </tr>
-        `
-    })
-    cartProduct.innerHTML = results
-    removeCartItem()
-}
+// function displayCartProduct() {
+//     let results = ""
+//     const cartProduct = document.getElementById("cart-product")
+//     cart.forEach((item) => {
+//         results += `
+//         <tr class="cart-item">
+//             <td></td>
+//             <td class="cart-image">
+//                 <img src="${item.img.singleImage}" alt="" data-id=${item.id} class="cart-product-image">
+//                 <i class="bi bi-x delete-cart" data-id=${item.id}></i>
+//             </td>
+//             <td>${item.name}</td>
+//             <td>$${item.price.newPrice.toFixed(2)}</td>
+//             <td>${item.quantity}</td>
+//             <td>$${(item.price.newPrice * item.quantity).toFixed(2)}</td>
+//         </tr>
+//         `
+//     })
+//     cartProduct.innerHTML = results
+//     removeCartItem()
+// }
 
-displayCartProduct()
+// displayCartProduct()
 
-function cartProductRoute() {
-    const images = document.querySelectorAll(".cart-product-image")
-    images.forEach((image) => {
-        image.addEventListener("click", (e) => {
-            const imageId = e.target.dataset.id
-            localStorage.setItem("productId", Number(imageId))
-            window.location.href = "single-product.html"
-        })
-    })
-}
+// function cartProductRoute() {
+//     const images = document.querySelectorAll(".cart-product-image")
+//     images.forEach((image) => {
+//         image.addEventListener("click", (e) => {
+//             const imageId = e.target.dataset.id
+//             localStorage.setItem("productId", Number(imageId))
+//             window.location.href = "single-product.html"
+//         })
+//     })
+// }
 
-cartProductRoute()
+// cartProductRoute()
 
 
-function removeCartItem() {
+// function removeCartItem() {
 
-    const btnDeleteCart = document.querySelectorAll(".delete-cart");
-    let cartItem = document.querySelector(".header-cart-count")
+//     const btnDeleteCart = document.querySelectorAll(".delete-cart");
+//     let cartItem = document.querySelector(".header-cart-count")
 
-    btnDeleteCart.forEach((button) => {
-        button.addEventListener("click", (e) => {
-            const id = e.target.dataset.id;
-            cart = cart.filter((item) => item.id !== Number(id));
-            displayCartProduct()
-            localStorage.setItem("cart", JSON.stringify(cart))
-            cartItem.innerHTML = cart.length
-            saveCardValues()
-        });
-    });
-}
+//     btnDeleteCart.forEach((button) => {
+//         button.addEventListener("click", (e) => {
+//             const id = e.target.dataset.id;
+//             cart = cart.filter((item) => item.id !== Number(id));
+//             displayCartProduct()
+//             localStorage.setItem("cart", JSON.stringify(cart))
+//             cartItem.innerHTML = cart.length
+//             saveCardValues()
+//         });
+//     });
+// }
 
 
 // function saveCardValues() {

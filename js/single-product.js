@@ -6,83 +6,54 @@ import valuesFunc from "./single-product/values.js"
 import tabsFunc from "./single-product/tabs.js"
 import commentsfunc from "./single-product/comments.js"
 
+// const mainImage = document.getElementById("single-image");
+// const thumbnails = document.querySelectorAll(".thum-product-single img");
 
+// thumbnails.forEach(thumb => {
+//     thumb.addEventListener("click", () => {
+//         // đổi ảnh chính
+//         mainImage.src = thumb.src;
 
-const productId = localStorage.getItem("productId")
-    ? JSON.parse(localStorage.getItem("productId"))
-    : localStorage.setItem("productId", JSON.stringify(1))
+//         // highlight thumbnail đang active
+//         thumbnails.forEach(t => t.classList.remove("active-thumb"));
+//         thumb.classList.add("active-thumb");
+//     });
+// });
 
+const glide = new Glide("#thumb-glide", {
+    type: "carousel", // loop vô hạn
+    perView: 4,
+    gap: 10,
+    focusAt: "center"
+});
 
-const products = localStorage.getItem("products")
-    ? JSON.parse(localStorage.getItem("products"))
-    : localStorage.setItem("products", JSON.stringify([]))
+const mainImage = document.getElementById("single-image");
+const thumbnails = document.querySelectorAll(".thum-product-single img");
 
+// gán click cho thumbnail
+thumbnails.forEach((thumb, index) => {
+    thumb.addEventListener("click", () => {
+        updateMainImage(index);
+        glide.go("=" + index); // nhảy slide đến thumbnail đó
+    });
+});
 
+// lắng nghe khi slide thay đổi bằng nút mũi tên / autoplay
+glide.on("run.after", () => {
+    const index = glide.index; // index hiện tại
+    updateMainImage(index);
+});
 
-const findProduct = products.find((item) => item.id === Number(productId))
+// hàm đổi ảnh chính + active thumbnail
+function updateMainImage(index) {
+    mainImage.src = thumbnails[index].src;
 
-/* product title */
-const productTitle = document.querySelector(".product-title")
-productTitle.innerHTML = findProduct.name
-
-
-/* product price */
-const productOldPrice = document.querySelector(".old-price")
-productOldPrice.innerHTML = `$${findProduct.price.oldPrice.toFixed(2)}`
-
-const productNewPrice = document.querySelector(".new-price")
-productNewPrice.innerHTML = `$${findProduct.price.newPrice.toFixed(2)}`
-
-/* product gallery */
-const singleImage = document.getElementById("single-image")
-singleImage.src = findProduct.img.singleImage
-
-/* gallery thumbs */
-
-const galleryThumbs = document.querySelector(".gallery-thumbs")
-let result = ""
-
-findProduct.img.thumbs.forEach((item) => {
-    result += `
-        <li class="glide__slide">
-            <img src="${item}" class="img-fluid" alt="">
-        </li>
-    `
-})
-
-galleryThumbs.innerHTML = result
-
-thumbsActiveFunc()
-product3()
-
-/* thumbs active */
-const productThumbs = document.querySelectorAll(".product-thumb .glide__slide img")
-productThumbs[0].classList.add("active")
-
-
-
-
-//add to cart
-const cart = localStorage.getItem("cart")
-    ? JSON.parse(localStorage.getItem("cart")) : []
-
-const btnAddCart = document.getElementById("add-to-cart")
-const quantity = document.getElementById("quantity")
-const cartItem = document.querySelector(".header-cart-count")
-
-const findCart = cart.find((item) => item.id === findProduct.id)
-
-if (findCart) {
-    btnAddCart.setAttribute("disabled", "disabled")
-    btnAddCart.style.opacity = 0.4
-    btnAddCart.style.cursor = "no-drop"
-} else {
-    btnAddCart.addEventListener("click", function () {
-        cart.push({ ...findProduct, quantity: Number(quantity.value) })
-        btnAddCart.setAttribute("disabled", "disabled")
-        btnAddCart.style.opacity = 0.4
-        btnAddCart.style.cursor = "no-drop"
-        localStorage.setItem("cart", JSON.stringify(cart))
-        cartItem.innerHTML = cart.length
-    })
+    thumbnails.forEach(t => t.classList.remove("active-thumb"));
+    thumbnails[index].classList.add("active-thumb");
 }
+
+// mount glide
+glide.mount();
+
+// set mặc định ban đầu
+updateMainImage(0);

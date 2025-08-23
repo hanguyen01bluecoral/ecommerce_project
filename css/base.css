@@ -1,11 +1,9 @@
 /* ! base start */
-@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,500&display=swap");
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Jost", sans-serif;
 }
 
 body {
@@ -39,7 +37,6 @@ p {
     width: 100%;
     margin: 0 auto;
 }
-
 
 .logo {
     font-size: 24px;
@@ -117,7 +114,6 @@ textarea {
     padding: 8px 8px 8px 15px;
 }
 
-
 input[type="text"]:focus,
 input[type="password"]:focus,
 input[type="number"]:focus,
@@ -133,6 +129,7 @@ input[type="number"]::-webkit-inner-spin-button {
 .img-fluid {
     width: 100%;
 }
+
 
 /* ! base end */
 

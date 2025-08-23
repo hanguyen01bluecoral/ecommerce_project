@@ -1,8 +1,8 @@
 import { product1, product2 } from "./glide.js"
 
 
-export let cart = localStorage.getItem("cart")
-    ? JSON.parse(localStorage.getItem("cart")) : []
+export let cart = localStorage.getItem("cart") ?
+    JSON.parse(localStorage.getItem("cart")) : []
 
 
 function addToCart(products) {
@@ -13,10 +13,10 @@ function addToCart(products) {
         if (inCart) {
             button.setAttribute("disabled", "disabled")
         } else {
-            button.addEventListener("click", function (e) {
+            button.addEventListener("click", function(e) {
                 const id = e.target.dataset.id
                 const findProduct = products.find((product) => product.id === Number(id))
-                cart.push({ ...findProduct, quantity: 1 })
+                cart.push({...findProduct, quantity: 1 })
                 localStorage.setItem("cart", JSON.stringify(cart))
                 button.setAttribute("disabled", "disabled")
                 cartItem.innerHTML = cart.length
