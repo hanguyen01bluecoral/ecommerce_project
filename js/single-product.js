@@ -6,54 +6,30 @@ import valuesFunc from "./single-product/values.js"
 import tabsFunc from "./single-product/tabs.js"
 import commentsfunc from "./single-product/comments.js"
 
-// const mainImage = document.getElementById("single-image");
-// const thumbnails = document.querySelectorAll(".thum-product-single img");
-
-// thumbnails.forEach(thumb => {
-//     thumb.addEventListener("click", () => {
-//         // đổi ảnh chính
-//         mainImage.src = thumb.src;
-
-//         // highlight thumbnail đang active
-//         thumbnails.forEach(t => t.classList.remove("active-thumb"));
-//         thumb.classList.add("active-thumb");
-//     });
-// });
-
 const glide = new Glide("#thumb-glide", {
-    type: "carousel", // loop vô hạn
+    type: "carousel",
     perView: 4,
     gap: 10,
     focusAt: "center"
 });
-
 const mainImage = document.getElementById("single-image");
 const thumbnails = document.querySelectorAll(".thum-product-single img");
-
-// gán click cho thumbnail
 thumbnails.forEach((thumb, index) => {
     thumb.addEventListener("click", () => {
         updateMainImage(index);
-        glide.go("=" + index); // nhảy slide đến thumbnail đó
+        glide.go("=" + index);
     });
 });
-
-// lắng nghe khi slide thay đổi bằng nút mũi tên / autoplay
 glide.on("run.after", () => {
-    const index = glide.index; // index hiện tại
+    const index = glide.index;
     updateMainImage(index);
 });
 
-// hàm đổi ảnh chính + active thumbnail
 function updateMainImage(index) {
     mainImage.src = thumbnails[index].src;
 
     thumbnails.forEach(t => t.classList.remove("active-thumb"));
     thumbnails[index].classList.add("active-thumb");
 }
-
-// mount glide
 glide.mount();
-
-// set mặc định ban đầu
 updateMainImage(0);
