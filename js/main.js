@@ -64,6 +64,7 @@ if (modal) {
 
 //! modal dialog end
 
+//accordion
 const accordionItemh = document.querySelectorAll(".ko-accordion-item-header");
 accordionItemh.forEach((accordionItemh) => {
     accordionItemh.addEventListener("click", (event) => {
