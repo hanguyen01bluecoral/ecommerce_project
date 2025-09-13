@@ -563,11 +563,35 @@ header .menu-dropdown-content a:hover {
 .section-title {
     text-align: center;
     margin-bottom: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
 }
 
 .section-title h2 {
     font-size: 32px;
     font-weight: 600;
+}
+
+.section-title img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+}
+
+.section-title p {
+    width: 600px;
+    height: auto;
+    text-align: center;
+}
+
+@media (max-width: 765px) {
+    .section-title p {
+        width: 100%;
+        height: auto;
+    }
 }
 
 
