@@ -272,8 +272,8 @@ get_header(); ?>
                     <div class="product-item swiper-slide">
                         <div class="product-image">
                             <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="<?php echo get_template_directory_uri(); ?>/assets/images1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="<?php echo get_template_directory_uri(); ?>/assets/images2" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
                             </a>
                         </div>
                         <div class="product-info">
