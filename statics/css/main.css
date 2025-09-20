@@ -889,6 +889,13 @@ header .menu-dropdown-content a:hover {
     border-color: #fff;
 }
 
+.btn-primary3 {
+    color: #fff;
+    background-color: #C19A6B;
+    border-color: #fff;
+    padding: 20px;
+}
+
 .btn-primary1:hover {
     color: #fff;
     background-color: #C19A6B;
@@ -1283,7 +1290,7 @@ header .menu-dropdown-content a:hover {
 
 .box-banner {
     width: 100%;
-    height: 400px;
+    height: 600px;
     position: relative;
     z-index: 1;
 }
@@ -1291,13 +1298,14 @@ header .menu-dropdown-content a:hover {
 .banner-contact img {
     display: inline-block;
     width: 100%;
-    height: 400px;
+    height: 600px;
+    object-fit: cover;
     z-index: 1;
 }
 
 .box-contact {
     width: 100%;
-    height: 2000px;
+    height: 1800px;
     z-index: 1;
 }
 
@@ -1344,9 +1352,15 @@ header .menu-dropdown-content a:hover {
     font-size: 40px;
 }
 
+.about-head p {
+    font-size: 18px;
+    text-align: justify;
+    line-height: 24px;
+}
+
 .about-content-block1 .about-img {
     width: 100%;
-    height: 400px;
+    height: 500px;
 }
 
 .about-vs-ms {
@@ -1360,8 +1374,9 @@ header .menu-dropdown-content a:hover {
 
 .about-content-block1 .about-img img {
     width: 100%;
-    height: 400px;
+    height: 500px;
     border-radius: 20px;
+    object-fit: cover;
 }
 
 .about-content-block2 {
@@ -1388,6 +1403,18 @@ header .menu-dropdown-content a:hover {
     margin: 0 auto;
 }
 
+.visson p {
+    font-size: 18px;
+    text-align: justify;
+    line-height: 24px;
+}
+
+.misson p {
+    font-size: 18px;
+    text-align: justify;
+    line-height: 24px;
+}
+
 .misson img {
     width: 160px;
     height: 160px;
@@ -1396,7 +1423,7 @@ header .menu-dropdown-content a:hover {
 
 .about-block {
     width: 100%;
-    height: 500px;
+    height: 600px;
     margin-top: 40px;
 }
 
@@ -1413,7 +1440,7 @@ header .menu-dropdown-content a:hover {
 @media (max-width: 767px) {
     .box-contact {
         width: 100%;
-        height: 2500px;
+        height: 2000px;
         z-index: 1;
     }
     .contact-heading {
@@ -1494,7 +1521,8 @@ header .menu-dropdown-content a:hover {
     }
     .about-block img {
         width: 100%;
-        height: auto;
+        height: 300px;
+        object-fit: cover;
     }
 }
 
@@ -1626,6 +1654,37 @@ header .menu-dropdown-content a:hover {
         text-align: center;
         font-size: 14px;
     }
+}
+
+.cart-emty {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.emty-content {
+    padding: 50px 0;
+    background-color: #fff;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 30px;
+    --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.2);
+    --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.emty-content svg {
+    width: 200px;
+    height: 200px;
 }
 
 

@@ -1142,7 +1142,7 @@ header .menu-dropdown-content a:hover {
 
 .box-banner {
     width: 100%;
-    height: 400px;
+    height: 600px;
     position: relative;
     z-index: 1
 }
@@ -1150,7 +1150,7 @@ header .menu-dropdown-content a:hover {
 .banner-contact img {
     display: inline-block;
     width: 100%;
-    height: 400px;
+    height: 600px;
     z-index: 1
 }
 
