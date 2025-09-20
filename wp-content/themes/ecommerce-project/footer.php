@@ -191,6 +191,7 @@
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3fpdp2bE3g6QaZMDp6v1hkE2TVk3XHkRbFqxkS1Q+c4=" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
     <!-- scripts end -->
+     <script src="//code.tidio.co/jtgaihclu0lrovitpuce8dgcwg0q8sgo.js" async></script>
 </body>
 
 </html>
