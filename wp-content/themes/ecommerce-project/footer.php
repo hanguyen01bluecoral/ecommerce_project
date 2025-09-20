@@ -8,16 +8,17 @@
                         <div class="footer-subscribe">
                             <div class="footer-subscribe-top">
                                 <h3 class="subscribe-title">
-                                    Get our emails for info on new items, sales and more.
+                                    Nhận email của chúng tôi để biết thông tin về các mặt hàng mới, giảm giá và nhiều hơn nữa.
                                 </h3>
+                                </br>
                                 <p class="subscribe-desc">
-                                    We'll email you a voucher worth $10 off your first order over $50.
+                                    Chúng tôi sẽ gửi cho bạn một phiếu giảm giá trị giá 30.000đ cho đơn hàng đầu tiên trị giá trên 200.000 đồng.
                                 </p>
                             </div>
                             <div class="footer-subscribe-bottom">
                                 <form>
                                     <input type="text" placeholder="enter your email addres" />
-                                    <button class="btn">Subscribe</button>
+                                    <button class="btn">Đăng Ký</button>
                                 </form>
                                 <p class="privacy-text">
                                     By subscribing you agree to our
@@ -28,9 +29,9 @@
                     </div>
                     <div class="contact-wrapper">
                         <div class="footer-contact-top">
-                            <h3 class="contact-title">Need help? <br> (+90) 123 456 78 90
+                            <h3 class="contact-title">Cần giúp đỡ? <br> (+84) 039 920 6789
                             </h3>
-                            <p class="contact-desc">We are available 8:00am – 7:00pm
+                            <p class="contact-desc">Chúng tôi mở cửa từ 8:00am – 23:00pm
                             </p>
                         </div>
                         <div class="footer-contact-bottom">
@@ -55,14 +56,16 @@
                 <div class="footer-widgets">
                     <div class="brand-info">
                         <div class="footer-logo">
-                            <a href="/" class="logo">LOGO</a>
+                            <a href="/" class="logo">
+                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/avatars/logo-1176x800-1.png" alt="hinh anh logo">
+                            </a>
                         </div>
                         <div class="footer-desc">
-                            Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis in termapol.
+                           <p>Trụ sở chính: Công ty Cổ Phần The Regal Coffee - ĐKKD: 0316 871719 do sở KHĐT TPHCM cấp lần đầu ngày 21/05/2021</p>
                         </div>
                         <div class="footer-contact">
                             <p>
-                                <a href="tel:123456789">(+800) 1234 5678 90</a> -
+                                <a href="tel:123456789">(+84) 039 920 6789</a> -
                                 <a href="mailto:info@example.com">info@example.com</a>
                             </p>
                         </div>

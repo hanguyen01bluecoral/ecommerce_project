@@ -101,29 +101,29 @@ get_header(); ?>
                 <li class="policy-item">
                     <i class="bi bi-truck"></i>
                     <div class="policy-texts">
-                        <strong>FREE DELIVERY</strong>
-                        <span>From $59.89</span>
+                        <strong>MIỄN PHÍ VẬN CHUYỂN</strong>
+                        <span>Từ 500.00đ</span>
                     </div>
                 </li>
                 <li class="policy-item">
                     <i class="bi bi-headset"></i>
                     <div class="policy-texts">
-                        <strong>SUPPORT 24/7</strong>
+                        <strong>HỖ TRỢ 24/7</strong>
                         <span>Online 24 hours</span>
                     </div>
                 </li>
                 <li class="policy-item">
                     <i class="bi bi-arrow-clockwise"></i>
                     <div class="policy-texts">
-                        <strong>30 DAYS RETURN</strong>
-                        <span>Simply return it within 30 days</span>
+                        <strong>TRẢ HÀNG TRONG 15 NGÀY</strong>
+                        <span>Chỉ cần hoàn hàng trong 15 ngày</span>
                     </div>
                 </li>
                 <li class="policy-item">
                     <i class="bi bi-credit-card"></i>
                     <div class="policy-texts">
-                        <strong>PAYMENT METHOD</strong>
-                        <span>Secure Payment</span>
+                        <strong>THANH TOÁN ONLINE</strong>
+                        <span>Hỗ trợ nhiều hình thức thanh toán</span>
                     </div>
                 </li>
             </ul>
@@ -187,7 +187,7 @@ get_header(); ?>
     <section class="categories mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
             <div class="section-title">
-                <h2>All Categories</h2>
+                <h2>Danh Mục Sản Phẩm</h2>
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh logo title">
                 <p>Nguồn gốc thật, hương vị thật, đam mê thật. Mỗi giọt cà phê là lời cam kết về chất lượng tuyệt đối.</p>
             </div>
@@ -262,7 +262,7 @@ get_header(); ?>
     <section class="products mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
             <div class="section-title">
-                <h2>Featured Products</h2>
+                <h2>Sản Phẩm Mới</h2>
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh caffe">
                 <p>Hương thơm của cà phê sạch luôn thuần khiết, dễ chịu và đầy cuốn hút – nét riêng mà chỉ hạt cà phê nguyên chất mới mang lại. Trái lại, các loại ngũ cốc rang như bắp, đậu nành thường phảng phất mùi tanh nhẹ, tinh ý một chút bạn có thể nhận
                     ra ngay.</p>
@@ -565,10 +565,10 @@ get_header(); ?>
             <div class="campaigns-wrapper">
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                        CÁCH PHA CÀ PHÊ <br /> MANG ĐẬM HƯƠNG <br /> VỊ CỔ XƯA
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        Tách cà phê đậm vị mà bạn đang thưởng thức, chính là kết quả của những nỗ lực không ngừng nghỉ của The Regal trong hơn nửa thế kỉ qua.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -577,10 +577,10 @@ get_header(); ?>
                 </div>
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                        HÀNH TRÌNH  <br /> CỦA TÁCH CÀ PHÊ <br /> ĐẬM VỊ
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        Tách cà phê đậm vị mà bạn đang thưởng thức, chính là kết quả của những nỗ lực không ngừng nghỉ của The Regal trong hơn nửa thế kỉ qua.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -591,10 +591,10 @@ get_header(); ?>
             <div class="campaigns-wrapper">
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                        GIỮ GÌN ĐẶC TÍNH <br /> THƯỢNG HẠNG CỦA <br /> HẠT CÀ PHÊ
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        Trân trọng giá trị truyền thống và giữ gìn đặc tính thượng hạng của hạt cà phê, hầu hết các công đoạn trong quy trình sản xuất đều được Phúc Long thực hiện thủ công. Tất cả được tuân thủ nghiêm ngặt đòi hỏi sự hoàn hảo từ bước khởi đầu.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -603,10 +603,10 @@ get_header(); ?>
                 </div>
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                        TÔN TRỌNG <br /> NGUYÊN BẢN CHO TÁCH <br /> CÀ PHÊ ĐẬM VỊ
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        The Regal sẽ luôn luôn đồng hành cùng bạn trên hành trình tìm kiếm những hạt cà phê ngon nhất, rang chúng cho đến mức hoàn hảo.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -622,7 +622,7 @@ get_header(); ?>
     <section class="products mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
             <div class="section-title">
-                <h2>Featured Products</h2>
+                <h2>Sản Phẩm Nổi Bật</h2>
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh caffe">
                 <p>Hương thơm của cà phê sạch luôn thuần khiết, dễ chịu và đầy cuốn hút – nét riêng mà chỉ hạt cà phê nguyên chất mới mang lại. Trái lại, các loại ngũ cốc rang như bắp, đậu nành thường phảng phất mùi tanh nhẹ, tinh ý một chút bạn có thể nhận
                     ra ngay.</p>
@@ -1005,7 +1005,7 @@ get_header(); ?>
     <section class="brands mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
             <div class="section-title">
-                <h2>Thương hiệu của chúng tôies</h2>
+                <h2>Thương Hiệu Của Chúng Tôi</h2>
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh logo title">
                 <p>THE REGAL COFFEE được xây với niềm đam mê của những thành viên sáng lập với đầy nhiệt huyết và quyết tâm tạo dựng một đế chế trên thị trường cà phê ở Việt Nam và trên thế giới.</p>
             </div>
@@ -1065,9 +1065,9 @@ get_header(); ?>
     <!-- ! campaign single start -->
     <section class="campaign-single mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
-            <div class="campaign-wrapper">
-                <h2>New Season Sale</h2>
-                <strong>40% OFF</strong>
+            <div class="campaign-wrapper" style="text-align: center;">
+                <h2>The Regal Coffee</h2>
+                <strong>MANG TINH HOA VÀ TÌNH YÊU CÀ PHÊ VIỆT VỀ NHÀ</strong>
                 <span></span>
                 <a href="#" class="btn1 btn-lg">
           SHOP NOW

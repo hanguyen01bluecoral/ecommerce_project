@@ -2278,7 +2278,7 @@ header .menu-dropdown-content a:hover {
 }
 
 .campaign-single {
-    background-image: url(../../img/single-campaign.png);
+    background-image: url("https://ndh.201.bluecoral.vn/wp-content/themes/ecommerce-project/assets/images/single-campaign.png");
     background-attachment: fixed;
     padding: 140px 15px;
     margin-bottom: 40px
@@ -2341,20 +2341,20 @@ header .menu-dropdown-content a:hover {
 }
 
 .campaigns-wrapper:first-child .campaign-item:nth-child(1) {
-    background-image: url(../../img/campaigns/banner1.png)
+    background-image: url("https://ndh.201.bluecoral.vn/wp-content/themes/ecommerce-project/assets/images/campaigns/banner1.png")
 }
 
 .campaigns-wrapper:first-child .campaign-item:nth-child(2) {
-    background-image: url(../../img/campaigns/banner2.png)
+    background-image: url("https://ndh.201.bluecoral.vn/wp-content/themes/ecommerce-project/assets/images/campaigns/banner2.png")
 }
 
 .campaigns-wrapper:nth-child(2) .campaign-item:first-child {
-    background-image: url(../../img/campaigns/banner3.png);
+    background-image: url("https://ndh.201.bluecoral.vn/wp-content/themes/ecommerce-project/assets/images/campaigns/banner3.png");
     flex: 5
 }
 
 .campaigns-wrapper:nth-child(2) .campaign-item:nth-child(2) {
-    background-image: url(../../img/campaigns/banner4.png);
+    background-image: url("https://ndh.201.bluecoral.vn/wp-content/themes/ecommerce-project/assets/images/campaigns/banner4.png");
     flex: 3
 }
 
