@@ -60,33 +60,9 @@ get_header(); ?>
                 </p>
             </div>
             <div class="contact-elements">
-                <form class="contact-form">
-                    <div>
-                        <label for="">Your Name
-                            <span>*</span>
-                        </label>
-                        <input type="text" required>
-                    </div>
-                    <div>
-                        <label for="">Your Email Address
-                            <span>*</span>
-                        </label>
-                        <input type="email" required>
-                    </div>
-                    <div>
-                        <label for="">Subject
-                            <span>*</span>
-                        </label>
-                        <input type="text" required>
-                    </div>
-                    <div>
-                        <label for="">Your Message
-                            <span>*</span>
-                        </label>
-                        <textarea required></textarea>
-                    </div>
-                    <button class="btn btn-sm form-button   ">Send Message</button>
-                </form>
+                
+                <?php echo do_shortcode('[fluentform id="4"]'); ?>
+
                 <div class="contact-info">
                     <div class="contact-info-item">
                         <strong>Clotya Store</strong>

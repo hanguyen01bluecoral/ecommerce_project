@@ -66,11 +66,8 @@
                             <button class="search-button">
                                 <i class="bi bi-search"></i>
                             </button>
-                            <a href="#">
-                                <i class="bi bi-heart"></i>
-                            </a>
                             <div class="header-cart">
-                                <a href="cart.html" class="header-cart-link">
+                                <a href="/cart" class="header-cart-link">
                                     <i class="bi bi-bag"></i>
                                     <span class="header-cart-count">0</span>
                                 </a>
@@ -90,17 +87,18 @@
             <p class="modal-text">
                 Start typing to see products you are looking for.
             </p>
-            <div class="search">
-                <input type="text" placeholder="Search a product" />
-                <button><i class="bi bi-search"></i></button>
-            </div>
+            <form action="/">
+                <div class="search">
+                    <input type="text" placeholder="Search a product" name="s"/>
+                    <button type="submit"><i class="bi bi-search"></i></button>
+                </div>
             </form>
             <div class="search-result">
                 <div class="search-heading">
                     <h3>RESULT FROM PRODUCT</h3>
                 </div>
                 <div class="results">
-
+                    
                 </div>
             </div>
             <i class="bi bi-x-circle" id="close-modal-search"></i>
