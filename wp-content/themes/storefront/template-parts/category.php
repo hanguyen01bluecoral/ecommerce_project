@@ -2,6 +2,7 @@
     $terms = get_terms(array(
         'taxonomy' => 'category',
         'hide_empty' => false,
+        'exclude' => [29], // exclude blog
     ));
 ?>
 <!-- category start -->

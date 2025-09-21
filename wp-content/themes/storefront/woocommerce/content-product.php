@@ -23,8 +23,9 @@ global $product;
 if ( ! is_a( $product, WC_Product::class ) || ! $product->is_visible() ) {
 	return;
 }
+//
 ?>
-<div class="product-item glide__slide <?php wc_product_class( '', $product ); ?>">
+<div <?php wc_product_class( 'product-item glide__slide', $product ); ?> >
 	<?php
 		/**
 		 * Hook: woocommerce_before_shop_loop_item.
