@@ -196,7 +196,7 @@ get_header(); ?>
                 <div class="swiper-wrapper">
                     <?php foreach ($terms as $term) : ?>
                         <?php 
-                            $featured_image = get_field('featured_image', $term->term_id) ?: [];
+                            $featured_image = get_field('featured_image', $term) ?: [];
                         ?>
                         <div class="category-item swiper-slide">
                             <a href="<?php echo get_category_link($term->term_id); ?>">
@@ -213,6 +213,23 @@ get_header(); ?>
     </section>
     <!-- ! category end-->
 
+    <?php 
+        $args = array(
+            'post_type' => 'product',
+            'posts_per_page' => -1,
+            'post_status' => 'publish',
+            'tax_query' => array(
+                'relation' => 'AND',
+                array(
+                    'taxonomy' => 'product_visibility',
+                    'field'    => 'name',
+                    'terms'    => 'featured',
+                    'operator' => 'IN',
+                ),
+            ),
+        );
+        $product_posts = get_posts($args);
+    ?>
     <!-- ! product start -->
     <section class="products mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
@@ -224,288 +241,45 @@ get_header(); ?>
             </div>
             <div class="swiper mySwiper3 done">
                 <div class="product-list swiper-wrapper">
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
+                    <?php foreach ($product_posts as $product_post) : ?>
+                        <?php 
+                            $product_item = wc_get_product($product_post->ID);
+                            $hover_image = get_field('hover_image', $product_post->ID) ?: [];
+                            $thumbnail_image = get_the_post_thumbnail_url( $product_post->ID );
+                            $price = $product_item->get_price();
+                            $regular_price = $product_item->get_regular_price();
+                            $max_percent_sale_off = kinhho_calculate_sale_percent($product_item);
+                        ?>
+                        <div class="product-item swiper-slide">
+                            <div class="product-image">
+                                <a href="/single-product.html">
+                                    <img src="<?php echo $thumbnail_image; ?>" alt="" class="img1" />
+                                    <img src="<?php echo @$hover_image["url"]; ?>" alt="" class="img2" />
                                 </a>
                             </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
+                            <div class="product-info">
+                                <a href="<?php echo get_permalink($product_item->ID); ?>" class="product-title"><?php echo get_the_title($product_post->ID); ?></a>
+                                <p><?php echo $product_post->post_excerpt; ?></p>
+                                <div class="product-prices">
+                                    <strong class="new-price"><?php echo wc_price($product_item->get_price()); ?></strong>
+                                </div>
+                                <?php if ($max_percent_sale_off !== 0) : ?>
+                                    <span class="product-discount">-<?php echo $max_percent_sale_off; ?>%</span>
+                                <?php endif; ?>
+                                <div class="product-links">
+                                    <a href="<?php echo get_home_url(null, '/cart?add-to-cart=' . get_the_ID()); ?>">
+                                        <i class="bi bi-basket-fill"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-eye-fill"></i>
+                                    </a>
+                                    <a href="#">
+                                        <i class="bi bi-share-fill"></i>
+                                    </a>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+                    <?php endforeach; ?>
                 </div>
                 <div class="swiper-button-next"></div>
                 <div class="swiper-button-prev"></div>
@@ -573,312 +347,11 @@ get_header(); ?>
     </section>
     <!-- ! campaigns end -->
 
-    <!-- ! product start -->
-    <section class="products mt-10 wow animate__animated animate__fadeInUp">
-        <div class="container">
-            <div class="section-title">
-                <h2>Featured Products</h2>
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh caffe">
-                <p>Hương thơm của cà phê sạch luôn thuần khiết, dễ chịu và đầy cuốn hút – nét riêng mà chỉ hạt cà phê nguyên chất mới mang lại. Trái lại, các loại ngũ cốc rang như bắp, đậu nành thường phảng phất mùi tanh nhẹ, tinh ý một chút bạn có thể nhận
-                    ra ngay.</p>
-            </div>
-            <div class="swiper mySwiper3 done">
-                <div class="product-list swiper-wrapper">
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="product-item swiper-slide">
-                        <div class="product-image">
-                            <a href="/single-product.html">
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/1.png" alt="" class="img1" />
-                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/products/product1/2.png" alt="" class="img2" />
-                            </a>
-                        </div>
-                        <div class="product-info">
-                            <a href="#" class="product-title"> Analogue Resin Strap </a>
-                            <ul class="product-star">
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-fill"></i>
-                                </li>
-                                <li>
-                                    <i class="bi bi-star-half"></i>
-                                </li>
-                            </ul>
-                            <div class="product-prices">
-                                <strong class="new-price">$108.00</strong>
-                                <span class="old-price">$165</span>
-                            </div>
-                            <span class="product-discount"> -17% </span>
-                            <div class="product-links">
-                                <a href="#">
-                                    <i class="bi bi-basket-fill"></i>
-                                </a>
-                                <button>
-                                    <i class="bi bi-heart-fill"></i>
-                                </button>
-                                <a href="#">
-                                    <i class="bi bi-eye-fill"></i>
-                                </a>
-                                <a href="#">
-                                    <i class="bi bi-share-fill"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
-            </div>
-        </div>
-    </section>
-    <!-- ! product end -->
-
     <?php 
-        get_posts(array(
+        $posts = get_posts(array(
             'post_type' => 'post',
             'posts_per_page' => 6,
-            
+            'post_status' => 'publish',
         ));
     ?>
     <!-- ! blogs start  -->
@@ -890,74 +363,28 @@ get_header(); ?>
                 <p>Cà phê sạch được hiểu đơn giản là loại cà phê được tạo ra từ 100% cà phê, không trộn lẫn bất kỳ loại hương liệu, hóa chất hay tạp chất nào khác.</p>
             </div>
             <ul class="blog-list">
-                <li class="blog-item">
-                    <a href="/blog" class="blog-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/blogs/blog1.jpg" alt="" />
-                    </a>
-                    <div class="blog-info">
-                        <div class="blog-info-top">
-                            <span>25 Feb, 2021</span> -
-                            <span>0 Comments</span>
+                <?php foreach ($posts as $post_item) : ?>
+                    <?php
+                        $featured_image = get_the_post_thumbnail_url( $post_item, 'thumbnail' );
+                    ?>
+                    <li class="blog-item">
+                        <a href="<?php echo get_permalink($post_item->ID); ?>" class="blog-image">
+                            <img src="<?php echo $featured_image; ?>" alt="" />
+                        </a>
+                        <div class="blog-info">
+                            <div class="blog-info-top">
+                                <span><?php echo get_the_date('d F, Y', $post_item->ID); ?></span> -
+                                <span>0 Comments</span>
+                            </div>
+                            <div class="blog-info-center">
+                                <a href="<?php echo get_permalink($post_item->ID); ?>"><?php echo get_the_title($post_item->ID); ?></a>
+                            </div>
+                            <div class="blog-info-bottom">
+                                <a href="<?php echo get_permalink($post_item->ID); ?>">Read More</a>
+                            </div>
                         </div>
-                        <div class="blog-info-center">
-                            <a href="blog.html"> Aliquam hendrerit mi metus </a>
-                        </div>
-                        <div class="blog-info-bottom">
-                            <a href="blog.html">Read More</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="blog-item">
-                    <a href="blog.html" class="blog-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/blogs/blog2.jpg" alt="" />
-                    </a>
-                    <div class="blog-info">
-                        <div class="blog-info-top">
-                            <span>25 Feb, 2021</span> -
-                            <span>0 Comments</span>
-                        </div>
-                        <div class="blog-info-center">
-                            <a href="blog.html"> Aliquam hendrerit mi metus </a>
-                        </div>
-                        <div class="blog-info-bottom">
-                            <a href="blog.html">Read More</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="blog-item">
-                    <a href="blog.html" class="blog-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/blogs/blog3.jpg" alt="" />
-                    </a>
-                    <div class="blog-info">
-                        <div class="blog-info-top">
-                            <span>25 Feb, 2021</span> -
-                            <span>0 Comments</span>
-                        </div>
-                        <div class="blog-info-center">
-                            <a href="blog.html"> Aliquam hendrerit mi metus </a>
-                        </div>
-                        <div class="blog-info-bottom">
-                            <a href="blog.html">Read More</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="blog-item">
-                    <a href="blog.html" class="blog-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/blogs/blog3.jpg" alt="" />
-                    </a>
-                    <div class="blog-info">
-                        <div class="blog-info-top">
-                            <span>25 Feb, 2021</span> -
-                            <span>0 Comments</span>
-                        </div>
-                        <div class="blog-info-center">
-                            <a href="blog.html"> Aliquam hendrerit mi metus </a>
-                        </div>
-                        <div class="blog-info-bottom">
-                            <a href="blog.html">Read More</a>
-                        </div>
-                    </div>
-                </li>
+                    </li>
+                <?php endforeach; ?>
             </ul>
         </div>
     </section>
@@ -1031,10 +458,10 @@ get_header(); ?>
                 <h2>New Season Sale</h2>
                 <strong>40% OFF</strong>
                 <span></span>
-                <a href="#" class="btn1 btn-lg">
-          SHOP NOW
-          <i class="bi bi-arrow-right"></i>
-        </a>
+                <a href="/shop" class="btn1 btn-lg">
+                    SHOP NOW
+                    <i class="bi bi-arrow-right"></i>
+                </a>
             </div>
         </div>
     </section>
