@@ -75,16 +75,16 @@
                     </div>
                     <div class="header-right">
                         <div class="header-right-links">
-                            <a href="account.html">
+                            <a href="/account">
                                 <i class="bi bi-person"></i>
                             </a>
                             <button class="search-button">
                                 <i class="bi bi-search"></i>
                             </button>
                             <div class="header-cart">
-                                <a href="/cart" class="header-cart-link">
+                                <a href="<?php echo esc_url( wc_get_cart_url() ); ?>" class="header-cart-link">
                                     <i class="bi bi-bag"></i>
-                                    <span class="header-cart-count">0</span>
+                                    <span class="header-cart-count"><?php echo storefront_woo_cart_available() ? WC()->cart->get_cart_contents_count() : 0; ?></span>
                                 </a>
                             </div>
                         </div>

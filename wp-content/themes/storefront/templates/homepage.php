@@ -86,43 +86,7 @@ get_header(); ?>
         </div>
     </section>
     <!-- ! slider end -->
-
-    <!-- ! policy start -->
-    <section class="policy wow animate__animated animate__fadeInUp">
-        <div class="container">
-            <ul class="policy-list">
-                <li class="policy-item">
-                    <i class="bi bi-truck"></i>
-                    <div class="policy-texts">
-                        <strong>FREE DELIVERY</strong>
-                        <span>From $59.89</span>
-                    </div>
-                </li>
-                <li class="policy-item">
-                    <i class="bi bi-headset"></i>
-                    <div class="policy-texts">
-                        <strong>SUPPORT 24/7</strong>
-                        <span>Online 24 hours</span>
-                    </div>
-                </li>
-                <li class="policy-item">
-                    <i class="bi bi-arrow-clockwise"></i>
-                    <div class="policy-texts">
-                        <strong>30 DAYS RETURN</strong>
-                        <span>Simply return it within 30 days</span>
-                    </div>
-                </li>
-                <li class="policy-item">
-                    <i class="bi bi-credit-card"></i>
-                    <div class="policy-texts">
-                        <strong>PAYMENT METHOD</strong>
-                        <span>Secure Payment</span>
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </section>
-    <!-- ! policy end -->
+    <?php get_template_part('template-parts/policy'); ?>
 
     <section class="container info">
         <div class="info-left">
@@ -176,42 +140,7 @@ get_header(); ?>
         </div>
     </section>
 
-    <?php 
-        $terms = get_terms(array(
-            'taxonomy' => 'category',
-            'hide_empty' => false,
-        ));
-    ?>
-    <!-- category start -->
-    <section class="categories mt-10 wow animate__animated animate__fadeInUp">
-        <div class="container">
-            <div class="section-title">
-                <h2>All Categories</h2>
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh logo title">
-                <p>Nguồn gốc thật, hương vị thật, đam mê thật. Mỗi giọt cà phê là lời cam kết về chất lượng tuyệt đối.</p>
-            </div>
-
-            <div class="category-list swiper mySwiper">
-                <!-- <ul class="category-list"> -->
-                <div class="swiper-wrapper">
-                    <?php foreach ($terms as $term) : ?>
-                        <?php 
-                            $featured_image = get_field('featured_image', $term) ?: [];
-                        ?>
-                        <div class="category-item swiper-slide">
-                            <a href="<?php echo get_category_link($term->term_id); ?>">
-                                <img src="<?php echo $featured_image["url"]; ?>" alt="" class="category-image" />
-                                <span class="category-title"><?php echo $term->name; ?></span>
-                            </a>
-                        </div>
-                    <?php endforeach; ?>
-                </div>
-                <!-- <div class="swiper-pagination"></div> -->
-                <!-- </ul> -->
-            </div>
-        </div>
-    </section>
-    <!-- ! category end-->
+    <?php get_template_part('template-parts/category', ''); ?>
 
     <?php 
         $args = array(
@@ -252,26 +181,23 @@ get_header(); ?>
                         ?>
                         <div class="product-item swiper-slide">
                             <div class="product-image">
-                                <a href="/single-product.html">
+                                <a href="<?php echo get_permalink($product_post->ID); ?>">
                                     <img src="<?php echo $thumbnail_image; ?>" alt="" class="img1" />
                                     <img src="<?php echo @$hover_image["url"]; ?>" alt="" class="img2" />
                                 </a>
                             </div>
                             <div class="product-info">
-                                <a href="<?php echo get_permalink($product_item->ID); ?>" class="product-title"><?php echo get_the_title($product_post->ID); ?></a>
-                                <p><?php echo $product_post->post_excerpt; ?></p>
+                                <a href="<?php echo get_permalink($product_post->ID); ?>" class="product-title"><?php echo get_the_title($product_post->ID); ?></a>
+                                <p><?php echo wp_trim_words($product_post->post_excerpt, 10, "..."); ?></p>
                                 <div class="product-prices">
-                                    <strong class="new-price"><?php echo wc_price($product_item->get_price()); ?></strong>
+                                    <?php echo $product_item->get_price_html(); ?>
                                 </div>
                                 <?php if ($max_percent_sale_off !== 0) : ?>
                                     <span class="product-discount">-<?php echo $max_percent_sale_off; ?>%</span>
                                 <?php endif; ?>
                                 <div class="product-links">
-                                    <a href="<?php echo get_home_url(null, '/cart?add-to-cart=' . get_the_ID()); ?>">
+                                    <a href="<?php echo get_home_url(null, '/cart?add-to-cart=' . $product_post->ID); ?>">
                                         <i class="bi bi-basket-fill"></i>
-                                    </a>
-                                    <a href="#">
-                                        <i class="bi bi-eye-fill"></i>
                                     </a>
                                     <a href="#">
                                         <i class="bi bi-share-fill"></i>
@@ -373,7 +299,7 @@ get_header(); ?>
                         </a>
                         <div class="blog-info">
                             <div class="blog-info-top">
-                                <span><?php echo get_the_date('d F, Y', $post_item->ID); ?></span> -
+                                <span><?php echo get_the_date('d M, Y', $post_item->ID); ?></span> -
                                 <span>0 Comments</span>
                             </div>
                             <div class="blog-info-center">

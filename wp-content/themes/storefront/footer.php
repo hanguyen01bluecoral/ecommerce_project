@@ -26,10 +26,11 @@
                                 </p>
                             </div>
                             <div class="footer-subscribe-bottom">
-                                <form>
+                                <?php echo do_shortcode('[fluentform id="3"]'); ?>
+                                <!-- <form>
                                     <input type="text" placeholder="enter your email addres" />
                                     <button class="btn">Subscribe</button>
-                                </form>
+                                </form> -->
                                 <p class="privacy-text">
                                     By subscribing you agree to our
                                     <a href="#">Terms & Conditions and Privacy & Cookies Policy.</a>
@@ -66,7 +67,9 @@
                 <div class="footer-widgets">
                     <div class="brand-info">
                         <div class="footer-logo">
-                            <a href="/" class="logo">LOGO</a>
+                            <a href="/" class="logo">
+                                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/avatars/logo-1176x800-1.png" alt="hinh anh logo">
+                            </a>
                         </div>
                         <div class="footer-desc">
                             Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis in termapol.

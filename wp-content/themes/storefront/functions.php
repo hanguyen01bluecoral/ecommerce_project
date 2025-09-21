@@ -128,3 +128,12 @@ function kinhho_calculate_sale_percent($product) {
 //     }
 //     if ($max_percentage > 0) echo "<div class='sale-perc'>-" . round($max_percentage) . "%</div>";
 // }
+
+add_filter( 'woocommerce_show_page_title', '__return_false' );
+
+
+// add_action('init', function() {
+// 	if (isset($_GET["tester"])) {
+// 		var_dump(WC()->template_path());
+// 	}
+// });

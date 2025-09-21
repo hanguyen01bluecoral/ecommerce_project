@@ -27,9 +27,13 @@ if ( ! function_exists( 'storefront_before_content' ) ) {
 	 * @return  void
 	 */
 	function storefront_before_content() {
+		if (is_shop()) { ?>
+			<?php get_template_part('template-parts/policy', ''); ?>
+			<?php get_template_part('template-parts/category', ''); ?>
+		<?php }
 		?>
-		<div id="primary" class="content-area">
-			<main id="main" class="site-main" role="main">
+		<!-- <div id="primary" class="content-area 9">
+			<main id="main" class="site-main" role="main"> -->
 		<?php
 	}
 }
