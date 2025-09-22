@@ -5,29 +5,29 @@
             <li class="policy-item">
                 <i class="bi bi-truck"></i>
                 <div class="policy-texts">
-                    <strong>FREE DELIVERY</strong>
-                    <span>From $59.89</span>
+                    <strong>GIAO HÀNG MIỄN PHÍ</strong>
+                    <span>Cho đơn hàng từ 500.000 đ</span>
                 </div>
             </li>
             <li class="policy-item">
                 <i class="bi bi-headset"></i>
                 <div class="policy-texts">
-                    <strong>SUPPORT 24/7</strong>
-                    <span>Online 24 hours</span>
+                    <strong>HỖ TRỢ 24/7</strong>
+                    <span>Trực tuyến 24 tiếng</span>
                 </div>
             </li>
             <li class="policy-item">
                 <i class="bi bi-arrow-clockwise"></i>
                 <div class="policy-texts">
-                    <strong>30 DAYS RETURN</strong>
-                    <span>Simply return it within 30 days</span>
+                    <strong>15 NGÀY TRẢ HÀNG MIỄN PHÍ</strong>
+                    <span>Được hoàn trả hàng trong 15 ngày</span>
                 </div>
             </li>
             <li class="policy-item">
                 <i class="bi bi-credit-card"></i>
                 <div class="policy-texts">
-                    <strong>PAYMENT METHOD</strong>
-                    <span>Secure Payment</span>
+                    <strong>NHIỀU HÌNH THỨC THANH TOÁN</strong>
+                    <span>Bảo mật trong thanh toán online</span>
                 </div>
             </li>
         </ul>

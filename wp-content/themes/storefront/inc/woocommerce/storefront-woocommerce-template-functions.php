@@ -642,7 +642,7 @@ if ( ! function_exists( 'storefront_promoted_products' ) ) {
 
 			if ( wc_get_featured_product_ids() ) {
 
-				echo '<h2>' . esc_html__( 'Featured Products', 'storefront' ) . '</h2>';
+				echo '<h2>' . esc_html__( 'SẢN PHẨM NỔI BẬT', 'storefront' ) . '</h2>';
 
 				// phpcs:disable WordPress.Security.EscapeOutput.OutputNotEscaped
 				echo storefront_do_shortcode(

@@ -186,9 +186,9 @@ get_header(); ?>
                                     <img src="<?php echo @$hover_image["url"]; ?>" alt="" class="img2" />
                                 </a>
                             </div>
-                            <div class="product-info">
+                            <div class="product-info" style="padding: 10px;">
                                 <a href="<?php echo get_permalink($product_post->ID); ?>" class="product-title"><?php echo get_the_title($product_post->ID); ?></a>
-                                <p><?php echo wp_trim_words($product_post->post_excerpt, 10, "..."); ?></p>
+                                <p class="product-desc"><?php echo wp_trim_words($product_post->post_excerpt, 10, "..."); ?></p>
                                 <div class="product-prices">
                                     <?php echo $product_item->get_price_html(); ?>
                                 </div>
@@ -220,10 +220,10 @@ get_header(); ?>
             <div class="campaigns-wrapper">
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                        CÁCH PHA CÀ PHÊ <br /> MANG ĐẬM HƯƠNG VỊ <br /> CỔ XƯA
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        Tách cà phê đậm vị mà bạn đang thưởng thức, chính là kết quả của những nỗ lực không ngừng nghỉ của The Regal trong hơn nửa thế kỉ qua.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -232,10 +232,10 @@ get_header(); ?>
                 </div>
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                         HÀNH TRÌNH <br /> CỦA TÁCH CÀ PHÊ <br /> ĐẬM VỊ
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                         Tách cà phê đậm vị mà bạn đang thưởng thức, chính là kết quả của những nỗ lực không ngừng nghỉ của The Regal trong hơn nửa thế kỉ qua.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -246,10 +246,10 @@ get_header(); ?>
             <div class="campaigns-wrapper">
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                         GIỮ GÌN ĐẶC TÍNH <br /> THƯỢNG HẠNG CỦA <br /> HẠT CÀ PHÊ
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        Trân trọng giá trị truyền thống và giữ gìn đặc tính thượng hạng của hạt cà phê, hầu hết các công đoạn trong quy trình sản xuất đều được Phúc Long thực hiện thủ công. Tất cả được tuân thủ nghiêm ngặt đòi hỏi sự hoàn hảo từ bước khởi đầu.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -258,10 +258,10 @@ get_header(); ?>
                 </div>
                 <div class="campaign-item">
                     <h3 class="campaign-title">
-                        Fashion Month <br /> Ready in Capital <br /> Shop
+                        TÔN TRỌNG <br /> NGUYÊN BẢN CHO TÁCH <br /> CÀ PHÊ ĐẬM VỊ
                     </h3>
                     <p class="campaing-desc">
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor
+                        The Regal sẽ luôn luôn đồng hành cùng bạn trên hành trình tìm kiếm những hạt cà phê ngon nhất, rang chúng cho đến mức hoàn hảo.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
             View All
@@ -320,7 +320,7 @@ get_header(); ?>
     <section class="brands mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
             <div class="section-title">
-                <h2>Thương hiệu của chúng tôies</h2>
+                <h2>ĐỐI TÁC CỦA CHÚNG TÔI</h2>
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh logo title">
                 <p>THE REGAL COFFEE được xây với niềm đam mê của những thành viên sáng lập với đầy nhiệt huyết và quyết tâm tạo dựng một đế chế trên thị trường cà phê ở Việt Nam và trên thế giới.</p>
             </div>
@@ -380,14 +380,14 @@ get_header(); ?>
     <!-- ! campaign single start -->
     <section class="campaign-single mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
-            <div class="campaign-wrapper">
-                <h2>New Season Sale</h2>
-                <strong>40% OFF</strong>
+           <div class="campaign-wrapper" style="text-align: center;">
+                <h2>The Regal Coffee</h2>
+                <strong>MANG TINH HOA VÀ TÌNH YÊU CÀ PHÊ VIỆT VỀ NHÀ</strong>
                 <span></span>
-                <a href="/shop" class="btn1 btn-lg">
-                    SHOP NOW
-                    <i class="bi bi-arrow-right"></i>
-                </a>
+                <a href="#" class="btn1 btn-lg">
+          SHOP NOW
+          <i class="bi bi-arrow-right"></i>
+        </a>
             </div>
         </div>
     </section>
@@ -405,39 +405,40 @@ get_header(); ?>
         <div class="FAQ-content">
             <div class="ko-faq-accordion">
                 <div class="ko-accordion-item">
-                    <div class="ko-accordion-item-header">What does LOREM mean?</div>
+                    <div class="ko-accordion-item-header">Quán mở cửa vào thời gian nào?</div>
                     <div class="ko-accordion-item-body">
-                        <p class="ko-accordion-item-body-content">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="ko-accordion-item-body-content">Quán mở cửa từ 7:00 sáng – 11:00 tối tất cả các ngày trong tuần.</p>
                     </div>
                 </div>
                 <div class="ko-accordion-item">
-                    <div class="ko-accordion-item-header">Where can I subscribe to your newsletter?</div>
+                    <div class="ko-accordion-item-header">Cà phê bột của tiệm có nguồn gốc từ đâu?</div>
                     <div class="ko-accordion-item-body">
-                        <p class="ko-accordion-item-body-content">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="ko-accordion-item-body-content">Cà phê được chọn lọc từ các vùng trồng nổi tiếng như Buôn Ma Thuột, Cầu Đất, Gia Lai… đảm bảo 100% hạt cà phê nguyên chất, rang xay trực tiếp.</p>
                     </div>
                 </div>
                 <div class="ko-accordion-item">
-                    <div class="ko-accordion-item-header">Where can I edit my billing and shipping address?</div>
+                    <div class="ko-accordion-item-header">Tôi nên chọn loại cà phê nào để pha phin/pha máy?</div>
                     <div class="ko-accordion-item-body">
-                        <p class="ko-accordion-item-body-content">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="ko-accordion-item-body-content">Pha phin: Chọn Robusta hoặc phối trộn Arabica – Robusta đậm vị, thơm lâu.
+                                                                Pha máy (Espresso): Ưu tiên Arabica hoặc blend Arabica – Robusta có vị cân bằng.</p>
                     </div>
                 </div>
                 <div class="ko-accordion-item">
-                    <div class="ko-accordion-item-header">Can I order a free sample copy of a magazine?</div>
+                    <div class="ko-accordion-item-header">Tiệm có nhận xay cà phê theo yêu cầu không?</div>
                     <div class="ko-accordion-item-body">
-                        <p class="ko-accordion-item-body-content">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="ko-accordion-item-body-content">Có, bạn có thể chọn độ mịn/xay theo cách pha: phin, moka, espresso, cold brew…</p>
                     </div>
                 </div>
                 <div class="ko-accordion-item">
-                    <div class="ko-accordion-item-header">Are unsold magazines sent back to the publisher?</div>
+                    <div class="ko-accordion-item-header">Cách bảo quản cà phê bột tốt nhất?</div>
                     <div class="ko-accordion-item-body">
-                        <p class="ko-accordion-item-body-content">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="ko-accordion-item-body-content">Nên bảo quản trong túi/ hộp kín, để nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Sau khi mở gói, dùng tốt nhất trong vòng 1 tháng để giữ hương vị.</p>
                     </div>
                 </div>
                 <div class="ko-accordion-item">
-                    <div class="ko-accordion-item-header">Where can I find your disclaimer and privacy policy?</div>
+                    <div class="ko-accordion-item-header">Cà phê bột để được bao lâu?</div>
                     <div class="ko-accordion-item-body">
-                        <p class="ko-accordion-item-body-content">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="ko-accordion-item-body-content">Nếu chưa mở gói, hạn sử dụng 6 – 12 tháng tùy loại. Sau khi mở, nên dùng hết trong 1 – 2 tháng.</p>
                     </div>
                 </div>
             </div>

@@ -9,7 +9,7 @@
 <section class="categories mt-10 wow animate__animated animate__fadeInUp">
     <div class="container">
         <div class="section-title">
-            <h2>All Categories</h2>
+            <h2>DAH MỤC SẢN PHẨM</h2>
             <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh logo title">
             <p>Nguồn gốc thật, hương vị thật, đam mê thật. Mỗi giọt cà phê là lời cam kết về chất lượng tuyệt đối.</p>
         </div>
@@ -24,6 +24,7 @@
                     <div class="category-item swiper-slide">
                         <a href="<?php echo get_category_link($term->term_id); ?>">
                             <img src="<?php echo $featured_image["url"]; ?>" alt="" class="category-image" />
+                </br>
                             <span class="category-title"><?php echo $term->name; ?></span>
                         </a>
                     </div>
