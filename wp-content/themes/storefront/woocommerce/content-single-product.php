@@ -33,7 +33,7 @@ if ( post_password_required() ) {
 ?>
 
 <div id="product-<?php the_ID(); ?>" <?php wc_product_class( 'single-content', $product ); ?>>
-    <main class="site-main">
+    <main class="site-main container">
         <div class="product-gallery">
             <?php
             /**

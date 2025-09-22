@@ -2547,6 +2547,44 @@ bdi {
     margin: 15px 0
 }
 
+.product-description {
+    text-align: justify;
+    line-height: 23px;
+    font-size: 15px;
+}
+
+.variations {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid gainsboro;
+}
+
+.product_meta {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.variations button {
+    padding: 0 30px;
+    background-color: burlywood;
+}
+
+.site-main bdi {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.site-main .product-title {
+    margin-bottom: 10px;
+}
+
 .site-main .colors .colors-label,
 .site-main .values .values-label span {
     font-size: 14px;
