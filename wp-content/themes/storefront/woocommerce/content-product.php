@@ -26,6 +26,7 @@ if ( ! is_a( $product, WC_Product::class ) || ! $product->is_visible() ) {
 //
 ?>
 <div <?php wc_product_class( 'product-item glide__slide', $product ); ?> >
+	<div class="sale-badge"><?php echo kinhho_calculate_sale_percent($product); ?></div>
 	<?php
 		/**
 		 * Hook: woocommerce_before_shop_loop_item.

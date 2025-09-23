@@ -7,25 +7,14 @@
 
 get_header(); ?>
 
-	<div id="primary" class="content-area 2">
-		<main id="main" class="site-main" role="main">
-
-		<?php
+	<?php
 		while ( have_posts() ) :
 			the_post();
-
-			do_action( 'storefront_single_post_before' );
-
-			get_template_part( 'content', 'single' );
-
-			do_action( 'storefront_single_post_after' );
+			get_template_part( 'content', get_post_type() );
 
 		endwhile; // End of the loop.
-		?>
-
-		</main><!-- #main -->
-	</div><!-- #primary -->
+	?>
 
 <?php
-do_action( 'storefront_sidebar' );
+
 get_footer();
