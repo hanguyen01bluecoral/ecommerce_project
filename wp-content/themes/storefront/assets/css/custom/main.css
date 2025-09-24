@@ -3411,13 +3411,123 @@ bdi {
 
 /* search  */
 
+
+/* search  */
+
 .search-result {
     margin-top: 60px;
 }
 
 .search-result .search-head {
-    background-color: #df9595;
+    background-color: #FAF6F0;
     padding-top: 80px;
     padding-bottom: 80px;
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    position: relative;
+}
+
+.search-head .search-head-title {
+    font: 14px;
+    line-height: 20px;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+.search-head .search-page {
+    border-bottom: 1px solid black;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.search-head .search-page .search-input {
+    border: none !important;
+    background-color: transparent;
+    height: 60px;
+    font-size: 30px;
+    font-weight: 600;
+    color: black;
+    width: 92%;
+}
+
+.search-result .result-title {
+    margin-bottom: 40px;
+}
+
+.search-result .result-product {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d2d2d2;
+}
+
+.search-result:nth-child(0) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 1px solid #d2d2d2;
+}
+
+.result-product .result-product-img {
+    width: 100%;
+}
+
+.result-product .result-product-img img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.result-product .result-product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.result-product-info .result-product-info__title {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.result-product-info .result-product-info__desc {
+    font-size: 16px;
+    font-weight: 400;
+    color: #b8b6b6;
+    text-align: justify;
+}
+
+.result-product-info .result-product-info__price {
+    font-size: 20px;
+    font-weight: 600;
+    color: red;
+    line-height: 24px;
+}
+
+@media (max-width:765px) {
+    .search-result .result-product {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #d2d2d2;
+    }
+    .result-product .result-product-img img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
 }
