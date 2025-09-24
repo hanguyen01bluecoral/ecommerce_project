@@ -78,3 +78,9 @@ get_template_part('template-parts/featured', 'products');
 ?>
 
 <?php do_action( 'woocommerce_after_single_product' ); ?>
+
+<h3>Review Sản phẩm</h3>
+<?php  foreach (get_comments() as $comment): ?>
+    <div><?php echo $comment->comment_author; ?> said: "<?php echo $comment->comment_content; ?>".</div>
+    <?php endforeach; ?>
+<?php comments_template(); ?>   

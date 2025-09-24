@@ -22,11 +22,11 @@ import searchFunc from "./search.js"
 
 //! add cartItem to localstorage start
 
-const cartItem = document.querySelector(".header-cart-count")
+// const cartItem = document.querySelector(".header-cart-count")
 
-cartItem.innerHTML = localStorage.getItem("cart") ?
-    JSON.parse(localStorage.getItem("cart")).length :
-    "0"
+// cartItem.innerHTML = localStorage.getItem("cart") ?
+//     JSON.parse(localStorage.getItem("cart")).length :
+//     "0"
 
 //! add cartItem to localstorage end
 

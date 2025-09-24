@@ -84,7 +84,7 @@
                             <div class="header-cart">
                                 <a href="<?php echo esc_url( wc_get_cart_url() ); ?>" class="header-cart-link">
                                     <i class="bi bi-bag"></i>
-                                    <span class="header-cart-count"><?php echo storefront_woo_cart_available() ? WC()->cart->get_cart_contents_count() : 0; ?></span>
+                                    <span class="header-cart-count"><?php echo WC()->cart->get_cart_contents_count(); ?></span>
                                 </a>
                             </div>
                         </div>

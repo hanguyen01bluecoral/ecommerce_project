@@ -48,10 +48,27 @@ if ( ! function_exists( 'storefront_after_content' ) ) {
 	 */
 	function storefront_after_content() {
 		?>
-			</main><!-- #main -->
-		</div><!-- #primary -->
-
+			<!-- </main>
+		</div> -->
+		
 		<?php
+		if (is_shop()) { ?>
+			<!-- ! campaign single start -->
+			<section class="campaign-single container">
+				<div class="container">
+					<div class="campaign-wrapper">
+						<h2>New Season Sale</h2>
+						<strong>40% OFF</strong>
+						<span></span>
+						<a href="/shop" class="btn btn-lg">
+							SHOP NOW
+							<i class="bi bi-arrow-right"></i>
+						</a>
+					</div>
+				</div>
+			</section>
+			<!-- ! campaign single end -->
+		<?php }
 		do_action( 'storefront_sidebar' );
 	}
 }
