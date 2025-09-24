@@ -829,6 +829,13 @@ header .menu-dropdown-content a:hover {
     border-color: #c19a6b
 }
 
+.btn-primary3 {
+    color: #fff;
+    background-color: #C19A6B;
+    border-color: #fff;
+    padding: 20px;
+}
+
 .cart-collaterals h2,
 .cart-collaterals table tr:not(:last-child) {
     border-bottom: 1px solid #dee0ea
@@ -1905,6 +1912,37 @@ header .menu-dropdown-content a:hover {
 }
 
 .single-content {}
+
+.cart-emty {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.emty-content {
+    padding: 50px 0;
+    background-color: #fff;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 30px;
+    --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.2);
+    --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.emty-content svg {
+    width: 200px;
+    height: 200px;
+}
 
 
 /* .type-product a {
