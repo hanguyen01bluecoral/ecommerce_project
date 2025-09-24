@@ -1307,7 +1307,8 @@ header .menu-dropdown-content a:hover {
 }
 
 .cart-form table img {
-    width: 60px
+    width: 60px;
+    height: 80px;
 }
 
 .cart-form .shop-table-wrapper {
@@ -1315,7 +1316,7 @@ header .menu-dropdown-content a:hover {
 }
 
 .cart-form table>:not(caption) *>* {
-    padding: 8px 0;
+    padding: 8px 5px;
     text-align: center
 }
 
@@ -1347,7 +1348,7 @@ header .menu-dropdown-content a:hover {
 .cart-item .cart-image .bi-x {
     font-size: 16px;
     position: absolute;
-    left: 20px;
+    left: 50px;
     top: 8px;
     background-color: #ee403d;
     color: #fff;
@@ -1463,8 +1464,14 @@ header .menu-dropdown-content a:hover {
 }
 
 .cart-collaterals .checkout button {
-    margin-top: 30px;
-    width: 100%
+    margin-top: 50px;
+    width: 100%;
+}
+
+.checkout a {
+    margin-top: 50px;
+    width: 100%;
+    text-align: center;
 }
 
 .blogs.blog-page .section-title {
@@ -3367,4 +3374,36 @@ bdi {
     color: white;
     font-size: 13px;
     font-weight: 500;
+}
+
+.woocommerce-shipping-methods li {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+
+.cart-collaterals table strong {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+.woocommerce-shipping-destination {
+    text-align: justify;
+    margin-top: 10px;
+}
+
+
+/* .woocommerce-shipping-destination,
+.woocommerce-shipping-calculator {
+    display: none;
+} */
+
+.quantity {
+    width: 130px;
+}
+
+.quantity input[type='number'] {
+    width: 55px !important;
 }
