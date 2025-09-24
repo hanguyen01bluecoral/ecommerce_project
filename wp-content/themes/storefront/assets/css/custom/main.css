@@ -3407,3 +3407,17 @@ bdi {
 .quantity input[type='number'] {
     width: 55px !important;
 }
+
+
+/* search  */
+
+.search-result {
+    margin-top: 60px;
+}
+
+.search-result .search-head {
+    background-color: #df9595;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    width: 100%;
+}
