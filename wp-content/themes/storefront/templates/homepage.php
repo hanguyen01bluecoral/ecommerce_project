@@ -88,7 +88,7 @@ get_header(); ?>
     <!-- ! slider end -->
     <?php get_template_part('template-parts/policy'); ?>
 
-    <section class="container info">
+    <section class="container info wow animate__animated animate__fadeInUp">
         <div class="info-left">
             <div class="sp1">
                 <div class="sp-content">
