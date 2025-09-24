@@ -1882,22 +1882,20 @@ header .menu-dropdown-content a:hover {
     top: 0
 }
 
-
-/* .last img {
+.product-item img {
     width: 100%;
     height: 300px !important;
     transition: .3s ease-in;
 }
 
-.last {
+.product-item {
     transition: .3s ease-in;
     transition: box-shadow 0.3s ease;
 }
 
-.last:hover {
+.product-item:hover {
     box-shadow: 0 8px 20px rgba(111, 78, 55, 0.35);
 }
-    */
 
 .product-item .onsale {
     display: none;
@@ -1942,6 +1940,10 @@ header .menu-dropdown-content a:hover {
 .emty-content svg {
     width: 200px;
     height: 200px;
+}
+
+.woocommerce-notices-wrapper {
+    display: none;
 }
 
 
