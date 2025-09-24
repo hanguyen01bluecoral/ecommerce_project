@@ -2857,7 +2857,8 @@ bdi {
 
 .single-product .single-image-wrapper {
     display: flex;
-    overflow: hidden
+    overflow: hidden;
+    position: relative;
 }
 
 .single-product .single-image-wrapper img {

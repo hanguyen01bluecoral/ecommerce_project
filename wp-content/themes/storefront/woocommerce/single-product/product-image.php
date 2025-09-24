@@ -40,7 +40,7 @@ $wrapper_classes   = apply_filters(
 ?>
 
 <div class="single-image-wrapper">
-	<div class="sale-badge"><?php echo kinhho_calculate_sale_percent($product); ?></div>
+	<div class="sale-badge"><?php echo kinhho_calculate_sale_percent($product); ?>%</div>
     <?php 
         // if ( $post_thumbnail_id ) {
 		// 	$html = wc_get_gallery_image_html( $post_thumbnail_id, true );
