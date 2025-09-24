@@ -1151,12 +1151,13 @@ header .menu-dropdown-content a:hover {
     display: inline-block;
     width: 100%;
     height: 600px;
-    z-index: 1
+    z-index: 1;
+    object-fit: cover;
 }
 
 .box-contact {
     width: 100%;
-    height: 2000px;
+    height: 2100px;
     z-index: 1
 }
 
@@ -1201,7 +1202,14 @@ header .menu-dropdown-content a:hover {
 
 .about-content-block1 .about-img {
     width: 100%;
-    height: 400px
+    height: 400px;
+    object-fit: cover;
+}
+
+.about-content-block1 .about-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
 }
 
 .about-vs-ms {
@@ -2974,11 +2982,11 @@ bdi {
     .about-head h2,
     .contact-heading .heading,
     .heading-partner h1 {
-        font-size: 30px
+        font-size: 30px;
     }
     .heading-partner p {
         font-size: 14px;
-        text-align: center
+        text-align: center;
     }
     .policy {
         margin: 40px 0;
@@ -3021,7 +3029,7 @@ bdi {
     }
     .box-contact {
         width: 100%;
-        height: 2500px;
+        height: 2600px;
         z-index: 1
     }
     .contact-heading {
@@ -3054,12 +3062,12 @@ bdi {
     .about-block h1,
     .about-vs-ms h1 {
         text-align: center;
-        font-size: 30px
+        font-size: 30px;
     }
     .about-content-block2 {
         margin-top: 30px;
         gap: 30px;
-        align-items: center
+        align-items: center;
     }
     .misson,
     .visson {
@@ -3084,7 +3092,7 @@ bdi {
     .btn2 {
         width: 100%;
         text-align: center;
-        font-size: 14px
+        font-size: 14px;
     }
     .slide-content {
         display: flex;
