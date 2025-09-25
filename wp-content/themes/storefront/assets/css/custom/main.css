@@ -1575,8 +1575,8 @@ header .menu-dropdown-content a:hover {
 
 .shop-prod .filter {
     width: 350px;
-    height: 100vh;
-    background-color: red;
+    height: 100%;
+    background-color: white;
 }
 
 .box-prod {
@@ -1611,8 +1611,8 @@ header .menu-dropdown-content a:hover {
     }
     .shop-prod .filter {
         width: 100%;
-        height: 100px;
-        background-color: red;
+        height: 100%;
+        background-color: white;
     }
 }
 
@@ -3530,4 +3530,11 @@ bdi {
         height: 200px;
         object-fit: cover;
     }
+}
+
+
+/* filter set  */
+
+.wpc-edit-filter-set {
+    display: none;
 }
