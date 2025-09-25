@@ -137,3 +137,22 @@ add_filter( 'woocommerce_show_page_title', '__return_false' );
 // 		var_dump(WC()->template_path());
 // 	}
 // });
+
+// Xóa text "Rated X out of 5"
+remove_action( 'woocommerce_review_before_comment_meta', 'woocommerce_review_display_rating', 10 );
+
+// Thêm lại cách hiển thị bằng icon sao
+add_action( 'woocommerce_review_before_comment_meta', 'custom_review_display_rating', 10 );
+function custom_review_display_rating() {
+    if ( $rating = intval( get_comment_meta( get_comment_ID(), 'rating', true ) ) ) {
+        echo '<div class="custom-star-rating">';
+        for ( $i = 1; $i <= 5; $i++ ) {
+            if ( $i <= $rating ) {
+                echo '<i class="fa-solid fa-star" style="color:#ffcc00; margin-right:2px;"></i>';
+            } else {
+                echo '<i class="fa-regular fa-star" style="color:#ccc; margin-right:2px;"></i>';
+            }
+        }
+        echo '</div>';
+    }
+}

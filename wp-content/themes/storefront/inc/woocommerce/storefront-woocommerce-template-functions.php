@@ -57,8 +57,8 @@ if ( ! function_exists( 'storefront_after_content' ) ) {
 			<section class="campaign-single container">
 				<div class="container">
 					<div class="campaign-wrapper">
-						<h2>New Season Sale</h2>
-						<strong>40% OFF</strong>
+						<h2>The Regal Coffee</h2>
+						<strong style="text-align: center;">MANG TINH HOA VÀ TÌNH YÊU CÀ PHÊ VIỆT VỀ NHÀ</strong>
 						<span></span>
 						<a href="/shop" class="btn btn-lg">
 							SHOP NOW

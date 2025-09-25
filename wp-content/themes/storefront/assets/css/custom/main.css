@@ -3621,3 +3621,158 @@ bdi {
         height: 1700px;
     }
 }
+
+
+/* Container của rating */
+
+.comment-form-rating .stars {
+    display: inline-flex;
+    gap: 6px;
+    cursor: pointer;
+}
+
+
+/* Reset link mặc định */
+
+.comment-form-rating .stars a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #ccc;
+    /* màu sao chưa chọn */
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+
+/* Icon Font Awesome (sao rỗng) */
+
+.comment-form-rating .stars a::before {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 400;
+    /* Regular (sao rỗng) */
+    content: "\f005";
+    /* fa-star */
+}
+
+
+/* Hover -> đổi sang sao vàng */
+
+.comment-form-rating .stars a:hover,
+.comment-form-rating .stars a:hover~a {
+    color: #ff9900;
+}
+
+
+/* Khi chọn (Woo thêm aria-checked="true" hoặc .active) */
+
+.comment-form-rating .stars a.active::before,
+.comment-form-rating .stars a[aria-checked="true"]::before {
+    font-weight: 900;
+    /* Solid (sao đầy) */
+    color: #ffcc00;
+}
+
+#review_form .comment-respond {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* Ẩn text "1 of 5 stars" */
+
+.comment-form-rating .stars a {
+    font-size: 0;
+    /* ẩn text */
+    text-decoration: none;
+    color: #ccc;
+    transition: color 0.3s;
+    margin: 0 2px;
+}
+
+
+/* Dùng Font Awesome cho icon sao */
+
+.comment-form-rating .stars a::before {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 400;
+    /* regular (sao rỗng) */
+    content: "\f005";
+    font-size: 28px;
+}
+
+
+/* Hover màu vàng */
+
+.comment-form-rating .stars a:hover,
+.comment-form-rating .stars a:hover~a {
+    color: #ff9900;
+}
+
+
+/* Khi chọn */
+
+.comment-form-rating .stars a.active::before,
+.comment-form-rating .stars a[aria-checked="true"]::before {
+    font-weight: 900;
+    /* solid (sao đầy) */
+    color: #ffcc00;
+}
+
+.comment-respond {
+    margin-top: 30px;
+}
+
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.comment-form-rating {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+}
+
+.comment-form-comment {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.comment-form input {
+    width: 134px;
+    height: 40px;
+    border: 1px solid lightgrey;
+    background-color: bisque;
+}
+
+.commentlist {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+    margin-top: 30px;
+}
+
+.comment_container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+}
+
+.comment_container img {
+    border-radius: 90px;
+}
+
+.comment_container .comment-text {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.product-item .star-rating {
+    display: none;
+}
