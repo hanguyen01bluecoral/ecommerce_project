@@ -20,7 +20,4 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <!-- <ul class="products columns-<?php //echo esc_attr( wc_get_loop_prop( 'columns' ) ); ?>"> -->
-<div class="container shop-prod">
-	<div class="filter"><?php echo do_shortcode('[fe_widget]'); ?></div>
-	<div class="box-prod <?php echo esc_attr( wc_get_loop_prop( 'columns' ) ); ?>">
-		<div class="products product1 glide__slides">
+

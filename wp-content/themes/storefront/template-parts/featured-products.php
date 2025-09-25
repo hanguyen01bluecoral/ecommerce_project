@@ -19,7 +19,7 @@
 <section class="products mt-10 wow animate__animated animate__fadeInUp">
     <div class="container">
         <div class="section-title">
-            <h2>Featured Products</h2>
+            <h2>Sản phẩm nổi bật</h2>
             <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh caffe">
             <p>Hương thơm của cà phê sạch luôn thuần khiết, dễ chịu và đầy cuốn hút – nét riêng mà chỉ hạt cà phê nguyên chất mới mang lại. Trái lại, các loại ngũ cốc rang như bắp, đậu nành thường phảng phất mùi tanh nhẹ, tinh ý một chút bạn có thể nhận
                 ra ngay.</p>
