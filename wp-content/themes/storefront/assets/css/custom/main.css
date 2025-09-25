@@ -69,6 +69,11 @@ a {
     margin: 0 auto
 }
 
+.woocommerce-order {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
+
 .logo {
     font-size: 24px;
     font-weight: 500;
@@ -188,6 +193,36 @@ input[type=number]::-webkit-inner-spin-button {
 @media (max-width:400px) {
     .container {
         max-width: 350px
+    }
+}
+
+@media (max-width:1208px) {
+    .woocommerce-order {
+        max-width: 992px !important;
+    }
+}
+
+@media (max-width:992px) {
+    .woocommerce-order {
+        max-width: 768px !important;
+    }
+}
+
+@media (max-width:768px) {
+    .woocommerce-order {
+        max-width: 576px !important;
+    }
+}
+
+@media (max-width:576px) {
+    .woocommerce-order {
+        max-width: 400px !important;
+    }
+}
+
+@media (max-width:400px) {
+    .woocommerce-order {
+        max-width: 350px !important;
     }
 }
 
@@ -3575,4 +3610,14 @@ bdi {
     flex-direction: column;
     justify-content: center;
     margin: 0 auto;
+}
+
+.woocommerce-order {
+    height: 1500px;
+}
+
+@media (max-width: 765px) {
+    .woocommerce-order {
+        height: 1700px;
+    }
 }

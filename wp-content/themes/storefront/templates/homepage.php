@@ -16,12 +16,11 @@ get_header(); ?>
             <div class="popup-wrapper">
                 <div class="popup-content">
                     <div class="popup-title">
-                        <h3>NEWSLETTER</h3>
+                        <h3>SALE OFF 50%</h3>
                     </div>
                     <p class="popup-text">
-                        Sign up to our newsletter and get exclusive deals you won find any where else straight to your inbox!
-                    </p>
-                    <?php echo do_shortcode('[fluentform id="3"]'); ?>
+                       Ngày 10 / 10 này giảm giá các mặt hàng lên đến 50%. Nhanh tay mua hàng ngay thôi nào
+                    <!-- <?php echo do_shortcode('[fluentform id="3"]'); ?> -->
                 </div>
             </div>
         </div>
