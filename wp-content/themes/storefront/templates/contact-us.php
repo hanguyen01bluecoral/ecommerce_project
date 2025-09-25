@@ -12,29 +12,29 @@ get_header(); ?>
             <li class="policy-item">
                 <i class="bi bi-truck"></i>
                 <div class="policy-texts">
-                    <strong>FREE DELIVERY</strong>
-                    <span>From $59.89</span>
+                    <strong>GIAO HÀNG MIỄN PHÍ</strong>
+                    <span>Cho đơn hàng từ 500.000 đ</span>
                 </div>
             </li>
             <li class="policy-item">
                 <i class="bi bi-headset"></i>
                 <div class="policy-texts">
-                    <strong>SUPPORT 24/7</strong>
-                    <span>Online 24 hours</span>
+                    <strong>HỖ TRỢ 24/7</strong>
+                    <span>Trực tuyến 24 tiếng</span>
                 </div>
             </li>
             <li class="policy-item">
                 <i class="bi bi-arrow-clockwise"></i>
                 <div class="policy-texts">
-                    <strong>30 DAYS RETURN</strong>
-                    <span>Simply return it within 30 days</span>
+                    <strong>15 NGÀY TRẢ HÀNG MIỄN PHÍ</strong>
+                    <span>Được hoàn trả hàng trong 15 ngày</span>
                 </div>
             </li>
             <li class="policy-item">
                 <i class="bi bi-credit-card"></i>
                 <div class="policy-texts">
-                    <strong>PAYMENT METHOD</strong>
-                    <span>Secure Payment</span>
+                    <strong>NHIỀU HÌNH THỨC THANH TOÁN</strong>
+                    <span>Bảo mật trong thanh toán online</span>
                 </div>
             </li>
         </ul>
@@ -47,16 +47,24 @@ get_header(); ?>
 <sectione class="contact">
     <div class="contact-top">
         <div class="contact-map">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195884.7199739243!2d32.76276475!3d39.903376550000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d347d520732db1%3A0xbdc57b0c0842b8d!2sAnkara!5e0!3m2!1str!2str!4v1674751584282!5m2!1str!2str"
-                width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.513722106331!2d106.700423!3d10.773374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f1df4b0c4b3%3A0x2a08a7cfba!2zQ8O0bmcgVHkgQ-G7lSBQaOG6p24gVGhlIFJlZ2FsIENvZmZlZQ!5e0!3m2!1svi!2svi!4v1695631234567!5m2!1svi!2svi" 
+  width="100%" 
+  height="500" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
         </div>
     </div>
     <div class="contact-bottom">
         <div class="contact-right container">
             <div class="contact-texts">
-                <h4>Contact With Us</h4>
-                <h2>Get In Touch</h2>
-                <p>In hac habitasse platea dictumst. Pellentesque viverra sem nec orci lacinia, in bibendum urna mollis. Quisque nunc lacus, varius vel leo a, pretium lobortis metus. Vivamus consectetur consequat justo.
+                <h4>Liên hệ với chúng tôi</h4>
+                <h2>LIÊN HỆ NGAY</h2>
+                <p>THE REGAL COFFEE được xây với niềm đam mê của những thành viên sáng lập với đầy nhiệt huyết
+và quyết tâm tạo dựng một đế chế trên thị trường cà phê ở Việt Nam và trên thế giới.
                 </p>
             </div>
             <div class="contact-elements">
@@ -66,16 +74,16 @@ get_header(); ?>
                 <div class="contact-info">
                     <div class="contact-info-item">
                         <strong>Clotya Store</strong>
-                        <p class="contact-streets">Clotya Store Germany — 785 15h Street, Office 478/B Green Mall Berlin, De 81566</p>
+                        <p class="contact-streets">Trụ sở chính: Công ty Cổ Phần The Regal Coffee - ĐKKD: 0316 871719 do sở KHĐT TPHCM cấp lần đầu ngày 21/05/2021</p>
                         <div class="contact-informations">
-                            <a href="tel:+123456789">Phone : +1 234 67 89</a>
-                            <a href="mailto:abc@gmail.com">Email : abc@gmail.com</a>
+                            <a href="tel:+123456789">Phone : (+84) 039 920 6789</a>
+                            <a href="mailto:info@example.com">Email : info@example.com</a>
                         </div>
                     </div>
                     <div class="contact-info-item">
-                        <strong>Opening Hours</strong>
-                        <p class="contact-date">Monday - Friday : 9am - 5pm</p>
-                        <p>Weekend Closed</p>
+                        <strong>Chúng tôi mở cửa</strong>
+                        <p class="contact-date"> từ 8:00am – 23:00pm</p>
+                        <p>Mở cửa các ngày trong tuần</p>
                     </div>
                 </div>
             </div>

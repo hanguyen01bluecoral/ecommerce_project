@@ -3,7 +3,7 @@
 $featured_image = get_the_post_thumbnail_url( get_the_ID(), 'medium' );
 
 ?>
-
+<a href="<?php echo get_permalink($product_post->ID); ?>">
 <div class="result-product">
     <div class="result-product-img">
         <img src="<?php echo $featured_image; ?>" alt="<?php echo get_the_title(); ?>">
@@ -16,3 +16,4 @@ $featured_image = get_the_post_thumbnail_url( get_the_ID(), 'medium' );
         <?php endif;?>
     </div>
 </div>
+</a>
