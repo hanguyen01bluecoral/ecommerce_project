@@ -75,7 +75,7 @@
                     </div>
                     <div class="header-right">
                         <div class="header-right-links">
-                            <a href="/account">
+                            <a href="/my-account">
                                 <i class="bi bi-person"></i>
                             </a>
                             <button class="search-button">
