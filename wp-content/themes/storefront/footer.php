@@ -208,5 +208,7 @@
 
 <?php wp_footer(); ?>
 
+<script src="//code.tidio.co/jtgaihclu0lrovitpuce8dgcwg0q8sgo.js" async></script>
+
 </body>
 </html>
