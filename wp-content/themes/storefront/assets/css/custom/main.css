@@ -2266,12 +2266,26 @@ bdi {
     border-bottom: 1px solid #dee0ea
 }
 
+.modal-wrapper .search {
+    border: 1px solid #764d4d;
+}
+
 .modal-wrapper .search input {
-    width: 90%
+    width: 90%;
+    height: 60px;
+}
+
+.modal-wrapper .search input[type='text'] {
+    width: 90%;
+    height: 60px;
+    border: 1px solid transparent !important;
 }
 
 .modal-wrapper .search button {
-    width: 10%
+    width: 10%;
+    background-color: wheat;
+    font-size: 26px;
+    color: #553131;
 }
 
 .modal-search .search-form {
@@ -2292,7 +2306,7 @@ bdi {
 .modal-search .search-form input {
     width: 100%;
     max-height: 42px;
-    border-color: #dee0ea!important
+    border-color: transparent!important
 }
 
 .modal-search .search-form button {
@@ -3461,8 +3475,9 @@ bdi {
 
 /* search  */
 
-.search-result {
+.modal-search .search-result {
     margin-top: 60px;
+    display: none;
 }
 
 .search-result .search-head {
@@ -3505,6 +3520,7 @@ bdi {
 
 .search-result .result-title {
     margin-bottom: 40px;
+    margin-top: 20px;
 }
 
 .search-result .result-product {

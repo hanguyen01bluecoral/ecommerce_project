@@ -99,9 +99,9 @@
     <!-- ! modal search start -->
     <div class="modal-search">
         <div class="modal-wrapper">
-            <h3 class="modal-title">Search for products</h3>
+            <h3 class="modal-title">Tìm Kiếm Sản Phẩm</h3>
             <p class="modal-text">
-                Start typing to see products you are looking for.
+                Bắt đầu tìm kiếm mọi thứ bạn muốn ở đây !
             </p>
             <form action="/">
                 <div class="search">
@@ -111,7 +111,7 @@
             </form>
             <div class="search-result">
                 <div class="search-heading">
-                    <h3>RESULT FROM PRODUCT</h3>
+                    <!-- <h3>RESULT FROM PRODUCT</h3> -->
                 </div>
                 <div class="results">
                     
