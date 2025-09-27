@@ -63,7 +63,7 @@ get_header(); ?>
             <div class="contact-texts">
                 <h4>Liên hệ với chúng tôi</h4>
                 <h2>LIÊN HỆ NGAY</h2>
-                <p>THE REGAL COFFEE được xây với niềm đam mê của những thành viên sáng lập với đầy nhiệt huyết
+                <p style="margin-top: 10px;">THE REGAL COFFEE được xây với niềm đam mê của những thành viên sáng lập với đầy nhiệt huyết
 và quyết tâm tạo dựng một đế chế trên thị trường cà phê ở Việt Nam và trên thế giới.
                 </p>
             </div>
@@ -73,7 +73,7 @@ và quyết tâm tạo dựng một đế chế trên thị trường cà phê �
 
                 <div class="contact-info">
                     <div class="contact-info-item">
-                        <strong>Clotya Store</strong>
+                        <strong>The Regal Coffee</strong>
                         <p class="contact-streets">Trụ sở chính: Công ty Cổ Phần The Regal Coffee - ĐKKD: 0316 871719 do sở KHĐT TPHCM cấp lần đầu ngày 21/05/2021</p>
                         <div class="contact-informations">
                             <a href="tel:+123456789">Phone : (+84) 039 920 6789</a>

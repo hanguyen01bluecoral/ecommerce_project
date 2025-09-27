@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 
+
 <?php wp_head(); ?>
 </head>
 
@@ -37,7 +38,7 @@
         <div class="global-notification">
             <div class="container">
                 <p>
-                    SUMMER SALE FOR ALL SWIM SUITS AND FREE EXPRESS INTERNATIONAL DELIVERY - OFF 50%! <a href="shop.html">SHOP NOW</a>
+                    GIẢM GIÁ 20/10 CHO TẤT CẢ CÁC SẢN PHẨM - LÊN TỚI 50%! <a href="shop.html">MUA NGAY</a>
                 </p>
             </div>
         </div>
@@ -56,19 +57,19 @@
                         <nav class="navigation">
                             <ul class="menu-list">
                                 <li class="menu-list-item">
-                                    <a href="/" class="menu-link active">Home</a>
+                                    <a href="/" class="menu-link active">Trang chủ</a>
                                 </li>
                                 <li class="menu-list-item megamenu-wrapper">
-                                    <a href="/shop" class="menu-link">Shop</a>
+                                    <a href="/shop" class="menu-link">Sản Phẩm</a>
                                 </li>
                                 <li class="menu-list-item">
-                                    <a href="/blog" class="menu-link">Blog</a>
+                                    <a href="/blog" class="menu-link">Tin Tức</a>
                                 </li>
                                 <li class="menu-list-item">
-                                    <a href="/contact" class="menu-link">Contact</a>
+                                    <a href="/contact" class="menu-link">Liên Hệ</a>
                                 </li>
                                 <li class="menu-list-item">
-                                    <a href="/about" class="menu-link">About Us</a>
+                                    <a href="/about" class="menu-link">Giới thiệu</a>
                                 </li>
                             </ul>
                         </nav>
@@ -76,9 +77,9 @@
                     </div>
                     <div class="header-right">
                         <div class="header-right-links">
-                            <a href="/my-account">
+                            <!-- <a href="/my-account">
                                 <i class="bi bi-person"></i>
-                            </a>
+                            </a> -->
                             <button class="search-button">
                                 <i class="bi bi-search"></i>
                             </button>
@@ -87,6 +88,10 @@
                                     <i class="bi bi-bag"></i>
                                     <span class="header-cart-count"><?php echo WC()->cart->get_cart_contents_count(); ?></span>
                                 </a>
+                            </div>
+
+                            <div class="menu-item gtranslate-item">
+                                 <?php echo do_shortcode('[gtranslate]'); ?>
                             </div>
                         </div>
                     </div>

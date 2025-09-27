@@ -204,11 +204,85 @@
     <script src="<?php echo get_template_directory_uri(); ?>/assets/js/custom/glide.js" type="module"></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+       <script src="https://pbutcher.uk/flipdown/js/flipdown/flipdown.js"></script>
     <!-- scripts end -->
 
 <?php wp_footer(); ?>
 
+<script>
+    function setupCountdown(campaignSelector, startTimeMillis, endTimeMillis) {
+  var second = 1000;
+  var minute = second * 60;
+  var hour = minute * 60;
+  var day = hour * 24;
+
+  function calculateRemaining() {
+    var now = new Date().getTime();
+    return now >= startTimeMillis && now < endTimeMillis ? endTimeMillis - now : 0;
+  }
+
+  var didRefresh = false;
+  var previousGap = calculateRemaining();
+
+  function countdown() {
+    var gap = calculateRemaining();
+    var shouldRefresh = (previousGap > day && gap <= day) || (previousGap > 0 && gap === 0);
+
+    previousGap = gap;
+
+    var textDay = Math.floor(gap / day);
+    var textHour = Math.floor((gap % day) / hour);
+    var textMinute = Math.floor((gap % hour) / minute);
+    var textSecond = Math.floor((gap % minute) / second);
+
+    if (document.querySelector(campaignSelector + ' .timer')) {
+      document.querySelector(campaignSelector + ' .day').innerText = textDay;
+      document.querySelector(campaignSelector + ' .hour').innerText = textHour;
+      document.querySelector(campaignSelector + ' .minute').innerText = textMinute;
+      document.querySelector(campaignSelector + ' .second').innerText = textSecond;
+    }
+
+    if (shouldRefresh && !didRefresh) {
+      didRefresh = true;
+      setTimeout(function() {
+        window.location.reload();
+      }, 30000 + Math.random() * 90000);
+    }
+  }
+
+  countdown();
+  setInterval(countdown, 1000);
+}
+
+document.addEventListener("DOMContentLoaded", function(event) {
+  if (!document.querySelectorAll || !document.body.classList) {
+    return;
+  }
+});
+
+// 👉 Bắt đầu từ bây giờ
+var startTime = new Date().getTime();
+// 👉 Kết thúc 20/10/2025 23:59:59 GMT+7
+var endTime = new Date("2025-10-20T23:59:59+07:00").getTime();
+
+setupCountdown(".campaign-0", startTime, endTime)
+</script>
+
 <script src="//code.tidio.co/jtgaihclu0lrovitpuce8dgcwg0q8sgo.js" async></script>
+
+<!--Start of Tawk.to Script-->
+//  <script type="text/javascript">
+// var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+// (function(){
+// var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+// s1.async=true;
+// s1.src='https://embed.tawk.to/68d73ec93625ad1927447ea9/1j64cqhpg';
+// s1.charset='UTF-8';
+// s1.setAttribute('crossorigin','*');
+// s0.parentNode.insertBefore(s1,s0);
+// })();
+// </script>
+<!--End of Tawk.to Script-->
 
 </body>
 </html>

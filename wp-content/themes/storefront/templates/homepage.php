@@ -19,8 +19,41 @@ get_header(); ?>
                         <h3>SALE OFF 50%</h3>
                     </div>
                     <p class="popup-text">
-                       Ngày 10 / 10 này giảm giá các mặt hàng lên đến 50%. Nhanh tay mua hàng ngay thôi nào
+                       Ngày 20 / 10 này giảm giá các mặt hàng lên đến 50%. Nhanh tay mua hàng ngay thôi nào </p>
                     <!-- <?php echo do_shortcode('[fluentform id="3"]'); ?> -->
+                    <div class="hero connect-page">
+                    <div class="">
+                        <div class="hero-body">
+                        <div class="campaign campaign-0">
+                            <div class="counter timer">
+                            <span class="title">Còn lại</span>
+                            <div class="counter-boxes">
+                                <div class="count-box">
+                                <h1 class="value day">0</h1>
+                                <span>Days</span>
+                                </div>
+                                <div class="count-box">
+                                <h1 class="value hour">0</h1>
+                                <span>Hours</span>
+                                </div>
+                                <div class="count-box">
+                                <h1 class="value minute">0</h1>
+                                <span>Minutes</span>
+                                </div>
+                                <div class="count-box">
+                                <h1 class="value second">0</h1>
+                                <span>Seconds</span>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div>
+                        <a href="https://ndh.201.bluecoral.vn/shop/" class="btn1 btn-primary4">Mua Ngay</a>
+                    </div>
                 </div>
             </div>
         </div>
