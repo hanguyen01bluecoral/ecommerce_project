@@ -246,6 +246,98 @@ get_header(); ?>
     </section>
     <!-- ! product end -->
 
+    <!-- Coupon -->
+     <section class="block-coupon wow animate__animated animate__fadeInUp">
+        <div class="container">
+            <div class="section-title">
+                <h2>KHUYẾN MÃI</h2>
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh caffe">
+                <p>Cà phê sạch được hiểu đơn giản là loại cà phê được tạo ra từ 100% cà phê, không trộn lẫn bất kỳ loại hương liệu, hóa chất hay tạp chất nào khác.</p>
+            </div>
+            <div class="block-coupon-items">
+                <div class="coupon-items">
+                    <div class="vien-trai">
+                        <span class="vien-trai-0"></span>
+                        <span class="vien-trai-2"></span>
+                        <span class="vien-trai-3"></span>
+                        <span class="vien-trai-4"></span>
+                        <span class="vien-trai-5"></span>
+                    </div>
+                    <div class="coupon-content">
+                        <p>free100k</p>
+                        <p class="coupon-des">sử dụng để giảm giá 100.000đ cho tất cả các mặt hàng</p>
+                    </div>
+                    <div class="vien-phai">
+                        <span class="vien-phai-0"></span>
+                        <span class="vien-phai-2"></span>
+                        <span class="vien-phai-3"></span>
+                        <span class="vien-phai-4"></span>
+                        <span class="vien-phai-5"></span>
+                    </div>
+                </div>
+                <div class="coupon-items">
+                    <div class="vien-trai">
+                        <span class="vien-trai-0"></span>
+                        <span class="vien-trai-2"></span>
+                        <span class="vien-trai-3"></span>
+                        <span class="vien-trai-4"></span>
+                        <span class="vien-trai-5"></span>
+                    </div>
+                    <div class="coupon-content">
+                        <p>coffee50k</p>
+                        <p class="coupon-des">sử dụng để giảm giá 50.000đ cho tất cả các mặt hàng</p>
+                    </div>
+                    <div class="vien-phai">
+                        <span class="vien-phai-0"></span>
+                        <span class="vien-phai-2"></span>
+                        <span class="vien-phai-3"></span>
+                        <span class="vien-phai-4"></span>
+                        <span class="vien-phai-5"></span>
+                    </div>
+                </div>
+                <div class="coupon-items">
+                    <div class="vien-trai">
+                        <span class="vien-trai-0"></span>
+                        <span class="vien-trai-2"></span>
+                        <span class="vien-trai-3"></span>
+                        <span class="vien-trai-4"></span>
+                        <span class="vien-trai-5"></span>
+                    </div>
+                    <div class="coupon-content">
+                        <p>coffee0909</p>
+                        <p class="coupon-des">sử dụng để giảm giá 10% cho tất cả các mặt hàng</p>
+                    </div>
+                    <div class="vien-phai">
+                        <span class="vien-phai-0"></span>
+                        <span class="vien-phai-2"></span>
+                        <span class="vien-phai-3"></span>
+                        <span class="vien-phai-4"></span>
+                        <span class="vien-phai-5"></span>
+                    </div>
+                </div>
+                <div class="coupon-items">
+                    <div class="vien-trai">
+                        <span class="vien-trai-0"></span>
+                        <span class="vien-trai-2"></span>
+                        <span class="vien-trai-3"></span>
+                        <span class="vien-trai-4"></span>
+                        <span class="vien-trai-5"></span>
+                    </div>
+                    <div class="coupon-content">
+                        <p>MÃ GIẢM GIÁ</p>
+                    </div>
+                    <div class="vien-phai">
+                        <span class="vien-phai-0"></span>
+                        <span class="vien-phai-2"></span>
+                        <span class="vien-phai-3"></span>
+                        <span class="vien-phai-4"></span>
+                        <span class="vien-phai-5"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+
     <!-- ! campaigns start -->
     <section class="campaigns mt-10 wow animate__animated animate__fadeInUp">
         <div class="container">
@@ -258,7 +350,7 @@ get_header(); ?>
                         Tách cà phê đậm vị mà bạn đang thưởng thức, chính là kết quả của những nỗ lực không ngừng nghỉ của The Regal trong hơn nửa thế kỉ qua.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
-            View All
+            Xem ngay
             <i class="bi bi-arrow-right"></i>
           </a>
                 </div>
@@ -270,7 +362,7 @@ get_header(); ?>
                          Tách cà phê đậm vị mà bạn đang thưởng thức, chính là kết quả của những nỗ lực không ngừng nghỉ của The Regal trong hơn nửa thế kỉ qua.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
-            View All
+           Xem ngay
             <i class="bi bi-arrow-right"></i>
           </a>
                 </div>
@@ -284,7 +376,7 @@ get_header(); ?>
                         Trân trọng giá trị truyền thống và giữ gìn đặc tính thượng hạng của hạt cà phê, hầu hết các công đoạn trong quy trình sản xuất đều được Phúc Long thực hiện thủ công. Tất cả được tuân thủ nghiêm ngặt đòi hỏi sự hoàn hảo từ bước khởi đầu.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
-            View All
+            Xem ngay
             <i class="bi bi-arrow-right"></i>
           </a>
                 </div>
@@ -296,7 +388,7 @@ get_header(); ?>
                         The Regal sẽ luôn luôn đồng hành cùng bạn trên hành trình tìm kiếm những hạt cà phê ngon nhất, rang chúng cho đến mức hoàn hảo.
                     </p>
                     <a href="#" class="btn1 btn-primary1">
-            View All
+            Xem ngay
             <i class="bi bi-arrow-right"></i>
           </a>
                 </div>

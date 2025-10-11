@@ -9,7 +9,7 @@
 <section class="categories mt-10 wow animate__animated animate__fadeInUp">
     <div class="container">
         <div class="section-title">
-            <h2>DAH MỤC SẢN PHẨM</h2>
+            <h2>DANH MỤC SẢN PHẨM</h2>
             <img src="<?php echo get_template_directory_uri(); ?>/assets/images/title-separator.png" alt="hinh anh logo title">
             <p>Nguồn gốc thật, hương vị thật, đam mê thật. Mỗi giọt cà phê là lời cam kết về chất lượng tuyệt đối.</p>
         </div>

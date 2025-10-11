@@ -3947,3 +3947,122 @@ bdi {
     height: auto;
     border-radius: 3px;
 }
+
+
+.comment-form-author, 
+.comment-form-email, 
+.comment-form-cookies-consent {
+    display: none;
+}
+
+.block-coupon {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.block-coupon .block-coupon-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width:765px) {
+    .block-coupon .block-coupon-items {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+.block-coupon-items .coupon-items {
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    background-color: #704949;
+    position: relative;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.vien-trai {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 5px;
+    left: -10px;
+    gap: 5px;
+}
+
+.vien-trai .vien-trai-0, .vien-trai-2, .vien-trai-4, .vien-trai-5 {
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    background-color: white;
+}
+
+.vien-trai .vien-trai-3 {
+    width: 22px;
+    height: 22px;
+    border-radius: 50px;
+    background-color: white;
+}
+
+.vien-phai {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 5px;
+    right: -10px;
+    gap: 5px;
+}
+
+.vien-phai .vien-phai-0, .vien-phai-2, .vien-phai-4, .vien-phai-5 {
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    background-color: white;
+}
+
+.vien-phai .vien-phai-3 {
+    width: 22px;
+    height: 22px;
+    border-radius: 50px;
+    background-color: white;
+}
+
+.coupon-items .coupon-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: center;
+    color: white;
+}
+
+.coupon-des {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    color: darkgray;
+}
+
+.privacy-wrapper {
+    text-align: justify;
+    line-height: 3;
+}
+
+.shipping-policy-wrapper {
+    text-align: justify;
+    line-height: 3;
+}
+
+.return-policy-wrapper {
+    text-align: justify;
+    line-height: 3;
+}

@@ -156,3 +156,31 @@ function custom_review_display_rating() {
         echo '</div>';
     }
 }
+
+add_filter( 'the_content', function( $content ) {
+    if ( is_privacy_policy() && in_the_loop() && is_main_query() ) {
+        return '<div class="container privacy-wrapper">' . $content . '</div>';
+    }
+    return $content;
+});
+
+add_filter( 'the_content', function( $content ) {
+    if ( is_page('chinh-sach-van-van-chuyen') && in_the_loop() && is_main_query() ) {
+        return '<div class="container shipping-policy-wrapper">' . $content . '</div>';
+    }
+    return $content;
+});
+
+add_filter( 'the_content', function( $content ) {
+    if ( is_page('chinh-sach-hoan-tra') && in_the_loop() && is_main_query() ) {
+        return '<div class="container return-policy-wrapper">' . $content . '</div>';
+    }
+    return $content;
+});
+
+add_filter( 'the_content', function( $content ) {
+    if ( is_page('huong-dan-mua-hang') && in_the_loop() && is_main_query() ) {
+        return '<div class="container return-policy-wrapper">' . $content . '</div>';
+    }
+    return $content;
+});

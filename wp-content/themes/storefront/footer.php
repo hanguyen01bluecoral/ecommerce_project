@@ -82,82 +82,76 @@
                         </div>
                     </div>
                     <div class="widget-nav-menu">
-                        <h4>Information</h4>
+                        <h4>Thông Tin</h4>
                         <ul class="menu-list">
                             <li>
-                                <a href="#">About Us</a>
+                                <a href="https://ndh.201.bluecoral.vn/about/">Về chúng tôi</a>
                             </li>
                             <li>
-                                <a href="#">Privacy Policy</a>
+                                <a href="https://ndh.201.bluecoral.vn/huong-dan-mua-hang/">Hướng dẫn mua hàng</a>
                             </li>
                             <li>
-                                <a href="#">Returns Policy</a>
+                                <a href="https://ndh.201.bluecoral.vn/blog/">Tin tức</a>
                             </li>
                             <li>
-                                <a href="#">Shipping Policy</a>
+                                <a href="https://ndh.201.bluecoral.vn/shop/">Cửa Hàng</a>
                             </li>
                             <li>
-                                <a href="#">Dropshipping</a>
+                                <a href="https://ndh.201.bluecoral.vn/contact-us/">Liên Hệ</a>
                             </li>
                         </ul>
                     </div>
                     <div class="widget-nav-menu">
-                        <h4>Account</h4>
+                        <h4>Cá Nhân</h4>
                         <ul class="menu-list">
                             <li>
-                                <a href="#">Dashboard</a>
+                                <a href="#">Đăng nhập</a>
                             </li>
                             <li>
-                                <a href="#">My Orders</a>
+                                <a href="#">Đăng ký</a>
                             </li>
                             <li>
-                                <a href="#">My Wishlist</a>
-                            </li>
-                            <li>
-                                <a href="#">Account details</a>
-                            </li>
-                            <li>
-                                <a href="#">Track My Orders</a>
+                                <a href="#">Giỏ hàng</a>
                             </li>
                         </ul>
                     </div>
                     <div class="widget-nav-menu">
-                        <h4>Shop</h4>
+                        <h4>Sản phẩm</h4>
                         <ul class="menu-list">
                             <li>
-                                <a href="#">Affiliate</a>
+                                <a href="#">Robusta</a>
                             </li>
                             <li>
-                                <a href="#">Bestsellers</a>
+                                <a href="#">Arabica</a>
                             </li>
                             <li>
-                                <a href="#">Discount</a>
+                                <a href="#">Anfarm Cầu Đất</a>
                             </li>
                             <li>
-                                <a href="#">Latest Products</a>
+                                <a href="#">Cold Bue</a>
                             </li>
                             <li>
-                                <a href="#">Sale Products</a>
+                                <a href="#">Pha phin giấy</a>
                             </li>
                         </ul>
                     </div>
                     <div class="widget-nav-menu">
-                        <h4>Categories</h4>
+                        <h4>Danh Mục</h4>
                         <ul class="menu-list">
                             <li>
-                                <a href="#">Women</a>
+                                <a href="#">Coffee bột</a>
                             </li>
                             <li>
-                                <a href="#">Men</a>
+                                <a href="#">Coffee hoà tan</a>
                             </li>
                             <li>
-                                <a href="#">Bags</a>
+                                <a href="#">Robusta</a>
                             </li>
                             <li>
-                                <a href="#">Outerwear</a>
+                                <a href="#">Arabica</a>
                             </li>
                             <li>
-                                <a href="#">Shoes</a>
+                                <a href="#">Cà phê pha phin giấy</a>
                             </li>
                         </ul>
                     </div>
@@ -179,13 +173,13 @@
                         <div class="footer-menu">
                             <ul class="footer-menu-list">
                                 <li class="list-item">
-                                    <a href="#">Privacy Policy</a>
+                                    <a href="https://ndh.201.bluecoral.vn/privacy-policy/">Chính sách bảo mật</a>
                                 </li>
                                 <li class="list-item">
-                                    <a href="#">Terms and Conditions</a>
+                                    <a href="https://ndh.201.bluecoral.vn/chinh-sach-van-van-chuyen/">Chính sách vận chuyển</a>
                                 </li>
                                 <li class="list-item">
-                                    <a href="#">Returns Policy</a>
+                                    <a href="https://ndh.201.bluecoral.vn/chinh-sach-hoan-tra/">Chính sách hoàn trả</a>
                                 </li>
                             </ul>
                         </div>
@@ -268,20 +262,20 @@ var endTime = new Date("2025-10-20T23:59:59+07:00").getTime();
 setupCountdown(".campaign-0", startTime, endTime)
 </script>
 
-<script src="//code.tidio.co/jtgaihclu0lrovitpuce8dgcwg0q8sgo.js" async></script>
+<!-- <script src="//code.tidio.co/jtgaihclu0lrovitpuce8dgcwg0q8sgo.js" async></script> -->
 
 <!--Start of Tawk.to Script-->
-//  <script type="text/javascript">
-// var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-// (function(){
-// var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-// s1.async=true;
-// s1.src='https://embed.tawk.to/68d73ec93625ad1927447ea9/1j64cqhpg';
-// s1.charset='UTF-8';
-// s1.setAttribute('crossorigin','*');
-// s0.parentNode.insertBefore(s1,s0);
-// })();
-// </script>
+  <script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/68d73ec93625ad1927447ea9/1j64cqhpg';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
 <!--End of Tawk.to Script-->
 
 </body>
